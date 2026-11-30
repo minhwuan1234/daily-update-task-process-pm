@@ -1,61 +1,19 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "responses": [
     {
-      "date": "2026-11-27",
-      "message": "em lÃÂÃÂ m nÃÂ¡ÃÂ»ÃÂt SN50 trong 1.5h, cÃÂÃÂ i adobe bÃÂ¡ÃÂºÃÂ£n mÃÂ¡ÃÂ»ÃÂi 15 phÃÂÃÂºt, hÃÂ¡ÃÂ»ÃÂp cuÃÂ¡ÃÂ»ÃÂi tuÃÂ¡ÃÂºÃÂ§n 15 phÃÂÃÂºt ÃÂ¡ÃÂºÃÂ¡",
-      "submittedAt": "2026-11-27T10:47:01.121Z",
+      "userId": "ou_e273fec35061a42660190f8c70f19882",
+      "submittedAt": "2026-11-30T10:46:28.366Z",
+      "date": "2026-11-30",
       "tasks": [
         {
-          "progress": "30%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "6h",
-          "title": "RnD: AI experiment"
+          "taskId": "ou_e273fec35061a42660190f8c70f19882-0",
+          "title": "Cengage: Video 2 ~7 mins tiếp",
+          "progress": "80%",
+          "timeSpent": "—"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-11-27",
-      "message": "~3h sÃ¡Â»Â­a OPM, Forest M8, PANDA infographic, UV D45 FDA\ncÃÂ²n lÃ¡ÂºÂ¡i sinh nhÃ¡ÂºÂ­t + hÃ¡Â»Âp + chÃ¡ÂºÂ¡y ÃÂi chÃ¡ÂºÂ¡y lÃ¡ÂºÂ¡i",
-      "submittedAt": "2026-11-27T10:48:09.325Z",
-      "tasks": [
-        {
-          "progress": "10%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4h",
-          "title": "Cengage: Video 5 ~7 mins (3.5)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-11-27",
-      "message": "0,5h hop team",
-      "submittedAt": "2026-11-27T14:21:04.462Z",
-      "tasks": [
-        {
-          "progress": "60%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "7.5h",
-          "title": "Cengage: Video 3 ~6.5 mins (3.5)"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
-    },
-    {
-      "date": "2026-11-27",
-      "message": "- Set up máy tính (1.5h)",
-      "submittedAt": "2026-11-27T15:26:22.801Z",
-      "tasks": [
-        {
-          "progress": "30%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "6.5h",
-          "title": "Cengage: Video 4 ~7 mins (3.5)"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+      "message": "cả ngày hôm nay làm Jollyarts"
     }
   ]
 }
