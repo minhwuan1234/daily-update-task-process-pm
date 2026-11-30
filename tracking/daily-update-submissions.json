@@ -8702,5 +8702,20 @@
     "hasBlocker": false,
     "source": "github-actions",
     "responseFile": "responses.json"
+  },
+  {
+    "submissionId": "daily-update_2026-11-30_ou_e273fec35061a42660190f8c70f19882_2026-11-30T10:46:28.366Z",
+    "toolId": "daily-update",
+    "toolName": "Daily Update Task Process PM",
+    "userId": "ou_e273fec35061a42660190f8c70f19882",
+    "memberName": "Duy Anh",
+    "date": "2026-11-30",
+    "submittedAt": "2026-11-30T10:46:28.366Z",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "taskCount": 1,
+    "hasMessage": true,
+    "hasBlocker": false,
+    "source": "github-actions",
+    "responseFile": "responses.json"
   }
 ]

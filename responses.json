@@ -2,18 +2,18 @@
   "date": "2026-11-30",
   "responses": [
     {
-      "userId": "ou_e273fec35061a42660190f8c70f19882",
-      "submittedAt": "2026-11-30T10:46:28.366Z",
       "date": "2026-11-30",
+      "message": "cả ngày hôm nay làm Jollyarts",
+      "submittedAt": "2026-11-30T10:46:28.366Z",
       "tasks": [
         {
-          "taskId": "ou_e273fec35061a42660190f8c70f19882-0",
-          "title": "Cengage: Video 2 ~7 mins tiếp",
           "progress": "80%",
-          "timeSpent": "—"
+          "taskId": "ou_e273fec35061a42660190f8c70f19882-0",
+          "timeSpent": "—",
+          "title": "Cengage: Video 2 ~7 mins tiếp"
         }
       ],
-      "message": "cả ngày hôm nay làm Jollyarts"
+      "userId": "ou_e273fec35061a42660190f8c70f19882"
     }
   ]
 }
