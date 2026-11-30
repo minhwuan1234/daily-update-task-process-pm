@@ -3,17 +3,31 @@
   "responses": [
     {
       "date": "2026-11-30",
-      "message": "cả ngày hôm nay làm Jollyarts",
+      "message": "cáº£ ngÃ y hÃ´m nay lÃ m Jollyarts",
       "submittedAt": "2026-11-30T10:46:28.366Z",
       "tasks": [
         {
           "progress": "80%",
           "taskId": "ou_e273fec35061a42660190f8c70f19882-0",
-          "timeSpent": "—",
-          "title": "Cengage: Video 2 ~7 mins tiếp"
+          "timeSpent": "â",
+          "title": "Cengage: Video 2 ~7 mins tiáº¿p"
         }
       ],
       "userId": "ou_e273fec35061a42660190f8c70f19882"
+    },
+    {
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-11-30T10:46:59.624Z",
+      "date": "2026-11-30",
+      "tasks": [
+        {
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "title": "RnD: AI experiment",
+          "progress": "40%",
+          "timeSpent": "—"
+        }
+      ],
+      "message": ""
     }
   ]
 }
