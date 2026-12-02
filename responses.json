@@ -30,18 +30,18 @@
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     },
     {
-      "userId": "ou_e0897ef23f084625d708cd50c16468db",
-      "submittedAt": "2026-12-02T11:08:38.699Z",
       "date": "2026-12-02",
+      "message": "Em sửa nội bộ SN 49 trong 1h, em làm SN 52 trong 1.5h ạ\nHôm qua em sửa nội bộ SN 49 2.5h và làm AI experiment 5.5h ạ",
+      "submittedAt": "2026-12-02T11:08:38.699Z",
       "tasks": [
         {
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "title": "RnD: AI experiment",
           "progress": "50%",
-          "timeSpent": "5.5h"
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "timeSpent": "5.5h",
+          "title": "RnD: AI experiment"
         }
       ],
-      "message": "Em sửa nội bộ SN 49 trong 1h, em làm SN 52 trong 1.5h ạ\nHôm qua em sửa nội bộ SN 49 2.5h và làm AI experiment 5.5h ạ"
+      "userId": "ou_e0897ef23f084625d708cd50c16468db"
     }
   ]
 }
