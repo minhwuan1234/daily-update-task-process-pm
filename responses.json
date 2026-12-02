@@ -16,18 +16,18 @@
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     },
     {
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-02T11:01:31.128Z",
       "date": "2026-12-02",
+      "message": "OKR (6h)",
+      "submittedAt": "2026-12-02T11:01:31.128Z",
       "tasks": [
         {
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "title": "Cengage: Video 4 ~7 mins tiếp",
           "progress": "100%",
-          "timeSpent": "2h"
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "timeSpent": "2h",
+          "title": "Cengage: Video 4 ~7 mins tiếp"
         }
       ],
-      "message": "OKR (6h)"
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     }
   ]
 }
