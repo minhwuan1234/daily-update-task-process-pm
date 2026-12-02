@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-02",
-      "message": "1h tÃ¬m ref giÃºp Giang\ncÃ²n láº¡i sá»­a UV cÃ¡c kiá»u con ÄÃ  Äiá»u",
+      "message": "1h tÃÂ¬m ref giÃÂºp Giang\ncÃÂ²n lÃ¡ÂºÂ¡i sÃ¡Â»Â­a UV cÃÂ¡c kiÃ¡Â»Âu con ÃÂÃÂ  ÃÂiÃ¡Â»Âu",
       "submittedAt": "2026-12-02T11:01:03.749Z",
       "tasks": [
         {
@@ -24,10 +24,24 @@
           "progress": "100%",
           "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
           "timeSpent": "2h",
-          "title": "Cengage: Video 4 ~7 mins tiếp"
+          "title": "Cengage: Video 4 ~7 mins tiáº¿p"
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-02T11:08:38.699Z",
+      "date": "2026-12-02",
+      "tasks": [
+        {
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "title": "RnD: AI experiment",
+          "progress": "50%",
+          "timeSpent": "5.5h"
+        }
+      ],
+      "message": "Em sửa nội bộ SN 49 trong 1h, em làm SN 52 trong 1.5h ạ\nHôm qua em sửa nội bộ SN 49 2.5h và làm AI experiment 5.5h ạ"
     }
   ]
 }
