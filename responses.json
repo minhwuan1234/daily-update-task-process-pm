@@ -2,18 +2,18 @@
   "date": "2026-12-02",
   "responses": [
     {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-02T11:01:03.749Z",
       "date": "2026-12-02",
+      "message": "1h tìm ref giúp Giang\ncòn lại sửa UV các kiểu con đà điểu",
+      "submittedAt": "2026-12-02T11:01:03.749Z",
       "tasks": [
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins",
           "progress": "20%",
-          "timeSpent": "4.5h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "timeSpent": "4.5h",
+          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins"
         }
       ],
-      "message": "1h tìm ref giúp Giang\ncòn lại sửa UV các kiểu con đà điểu"
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     }
   ]
 }
