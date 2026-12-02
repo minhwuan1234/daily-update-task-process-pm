@@ -1,95 +1,19 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "responses": [
     {
-      "date": "2026-11-30",
-      "message": "cÃÂÃÂÃÂÃÂ¡ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ£ ngÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ y hÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ´m nay lÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ m Jollyarts",
-      "submittedAt": "2026-11-30T10:46:28.366Z",
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-02T11:01:03.749Z",
+      "date": "2026-12-02",
       "tasks": [
         {
-          "progress": "80%",
-          "taskId": "ou_e273fec35061a42660190f8c70f19882-0",
-          "timeSpent": "ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
-          "title": "Cengage: Video 2 ~7 mins tiÃÂÃÂÃÂÃÂ¡ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ¿p"
-        }
-      ],
-      "userId": "ou_e273fec35061a42660190f8c70f19882"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "",
-      "submittedAt": "2026-11-30T10:46:59.624Z",
-      "tasks": [
-        {
-          "progress": "40%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ",
-          "title": "RnD: AI experiment"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "khoÃÂ¡ÃÂºÃÂ£ng 30-45p hÃÂ¡ÃÂ»ÃÂp\n~30p sÃÂ¡ÃÂ»ÃÂ­a UV D60 statement size\n~1,5h sÃÂ¡ÃÂ»ÃÂ­a IHF 1 2 4 \n~15p sÃÂ¡ÃÂ»ÃÂ­a UV linkedin",
-      "submittedAt": "2026-11-30T11:01:44.641Z",
-      "tasks": [
-        {
-          "progress": "30%",
           "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4.5h",
-          "title": "Cengage: Video 5 ~7 mins tiÃÂ¡ÃÂºÃÂ¿p"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "",
-      "submittedAt": "2026-11-30T11:02:17.505Z",
-      "tasks": [
-        {
-          "progress": "70%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 4 ~7 mins tiÃ¡ÂºÂ¿p"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "Sá»­a IHF M8 video 3 1h",
-      "submittedAt": "2026-11-30T11:35:52.459Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "timeSpent": "6h",
-          "title": "WWF Tonle Sap concept art"
-        },
-        {
+          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins",
           "progress": "20%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "timeSpent": "1h",
-          "title": "SN Community Health: 11 study guide (0.5)"
+          "timeSpent": "4.5h"
         }
       ],
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
-    },
-    {
-      "date": "2026-11-30",
-      "message": "",
-      "submittedAt": "2026-11-30T15:40:12.526Z",
-      "tasks": [
-        {
-          "progress": "90%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 3 ~6.5 mins tiếp"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": "1h tìm ref giúp Giang\ncòn lại sửa UV các kiểu con đà điểu"
     }
   ]
 }
