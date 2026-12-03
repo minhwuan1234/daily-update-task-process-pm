@@ -1,47 +1,19 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "responses": [
     {
-      "date": "2026-12-02",
-      "message": "1h tÃÂ¬m ref giÃÂºp Giang\ncÃÂ²n lÃ¡ÂºÂ¡i sÃ¡Â»Â­a UV cÃÂ¡c kiÃ¡Â»Âu con ÃÂÃÂ  ÃÂiÃ¡Â»Âu",
-      "submittedAt": "2026-12-02T11:01:03.749Z",
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-03T10:49:56.122Z",
+      "date": "2026-12-03",
       "tasks": [
         {
-          "progress": "20%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4.5h",
-          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "Cengage: Video 6 ~6.5 mins (3.25)",
+          "progress": "60%",
+          "timeSpent": "8h"
         }
       ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-02",
-      "message": "OKR (6h)",
-      "submittedAt": "2026-12-02T11:01:31.128Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "2h",
-          "title": "Cengage: Video 4 ~7 mins tiáº¿p"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-02",
-      "message": "Em sửa nội bộ SN 49 trong 1h, em làm SN 52 trong 1.5h ạ\nHôm qua em sửa nội bộ SN 49 2.5h và làm AI experiment 5.5h ạ",
-      "submittedAt": "2026-12-02T11:08:38.699Z",
-      "tasks": [
-        {
-          "progress": "50%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "5.5h",
-          "title": "RnD: AI experiment"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
+      "message": ""
     }
   ]
 }
