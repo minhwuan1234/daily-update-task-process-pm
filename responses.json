@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-03",
-      "message": "2h sÃ¡Â»Â­a PANDA info\n1h sÃ¡Â»Â­a UV linkedin phase 1 - post 2 (giannan)",
+      "message": "2h sÃÂ¡ÃÂ»ÃÂ­a PANDA info\n1h sÃÂ¡ÃÂ»ÃÂ­a UV linkedin phase 1 - post 2 (giannan)",
       "submittedAt": "2026-12-03T11:07:26.916Z",
       "tasks": [
         {
@@ -45,7 +45,7 @@
     },
     {
       "date": "2026-12-03",
-      "message": "em sửa nội bộ SN 49 trong 0.5h ạ",
+      "message": "em sá»­a ná»i bá» SN 49 trong 0.5h áº¡",
       "submittedAt": "2026-12-03T14:07:48.103Z",
       "tasks": [
         {
@@ -56,6 +56,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-03T15:51:48.352Z",
+      "date": "2026-12-03",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "Cengage: Video 5 ~7 mins (3.5)",
+          "progress": "20%",
+          "timeSpent": "3h"
+        }
+      ],
+      "message": "4h CSL, 1h Cengage vid 3 fix"
     }
   ]
 }
