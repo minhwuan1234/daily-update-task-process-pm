@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-03",
-      "message": "2h sửa PANDA info\n1h sửa UV linkedin phase 1 - post 2 (giannan)",
+      "message": "2h sá»­a PANDA info\n1h sá»­a UV linkedin phase 1 - post 2 (giannan)",
       "submittedAt": "2026-12-03T11:07:26.916Z",
       "tasks": [
         {
@@ -28,6 +28,20 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-03T11:17:33.937Z",
+      "date": "2026-12-03",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "KCL: Giant Panda anim (1.5)",
+          "progress": "30%",
+          "timeSpent": "5h"
+        }
+      ],
+      "message": "OKR (3h)"
     }
   ]
 }
