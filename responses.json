@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-03",
-      "message": "2h sá»­a PANDA info\n1h sá»­a UV linkedin phase 1 - post 2 (giannan)",
+      "message": "2h sÃ¡Â»Â­a PANDA info\n1h sÃ¡Â»Â­a UV linkedin phase 1 - post 2 (giannan)",
       "submittedAt": "2026-12-03T11:07:26.916Z",
       "tasks": [
         {
@@ -42,6 +42,20 @@
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-03T14:07:48.103Z",
+      "date": "2026-12-03",
+      "tasks": [
+        {
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "title": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins",
+          "progress": "50%",
+          "timeSpent": "7.5h"
+        }
+      ],
+      "message": "em sửa nội bộ SN 49 trong 0.5h ạ"
     }
   ]
 }
