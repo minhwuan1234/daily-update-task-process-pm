@@ -1,14 +1,14 @@
 {
-  "date": "2-Dec",
-  "generatedAt": "2026-12-02T10:58:49.986Z",
+  "date": "3-Dec",
+  "generatedAt": "2026-12-03T10:48:27.169Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "2-Dec",
+          "date": "3-Dec",
           "dueDate": "11/12",
-          "task": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins"
+          "task": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (0.5)+"
         }
       ]
     },
@@ -16,14 +16,9 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "2-Dec",
+          "date": "3-Dec",
           "dueDate": "10/12",
           "task": "Cengage: Video 6 ~6.5 mins (3.25)"
-        },
-        {
-          "date": "2-Dec",
-          "dueDate": "1/12",
-          "task": "SN Community Health: 11 study guide (0.5)"
         }
       ]
     },
@@ -31,9 +26,9 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "2-Dec",
-          "dueDate": null,
-          "task": "RnD: AI experiment"
+          "date": "3-Dec",
+          "dueDate": "18/12",
+          "task": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins"
         }
       ]
     },
@@ -41,14 +36,9 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "2-Dec",
+          "date": "3-Dec",
           "dueDate": "11/12",
           "task": "SN Priority: 48. Priority Nursing Actions During an MI  ~8 mins (2)"
-        },
-        {
-          "date": "2-Dec",
-          "dueDate": "11/12",
-          "task": "SN Priority: 49. Post‑MI Complications Nursing Students Must Know ~13 mins  (3)"
         }
       ]
     },
@@ -56,13 +46,23 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "2-Dec",
-          "dueDate": "3/12",
-          "task": "Cengage: Video 4 ~7 mins tiếp"
+          "date": "3-Dec",
+          "dueDate": "10/12",
+          "task": "KCL: Giant Panda anim (1.5)"
+        }
+      ]
+    },
+    {
+      "member": "Quân",
+      "tasks": [
+        {
+          "date": "3-Dec",
+          "dueDate": "10/12",
+          "task": "Cengage: Video 5 ~7 mins (3.5)"
         }
       ]
     }
   ],
-  "totalMembers": 5,
-  "totalTasks": 7
+  "totalMembers": 6,
+  "totalTasks": 6
 }
