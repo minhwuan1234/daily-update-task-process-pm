@@ -30,18 +30,18 @@
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     },
     {
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-03T11:17:33.937Z",
       "date": "2026-12-03",
+      "message": "OKR (3h)",
+      "submittedAt": "2026-12-03T11:17:33.937Z",
       "tasks": [
         {
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "title": "KCL: Giant Panda anim (1.5)",
           "progress": "30%",
-          "timeSpent": "5h"
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "timeSpent": "5h",
+          "title": "KCL: Giant Panda anim (1.5)"
         }
       ],
-      "message": "OKR (3h)"
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     }
   ]
 }
