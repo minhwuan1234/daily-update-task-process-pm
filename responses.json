@@ -2,18 +2,18 @@
   "date": "2026-12-04",
   "responses": [
     {
-      "userId": "ou_e0897ef23f084625d708cd50c16468db",
-      "submittedAt": "2026-12-04T11:20:09.424Z",
       "date": "2026-12-04",
+      "message": "Em sửa nội bộ SN 50 trong 1.5h, sửa SN 49 trong 15 phút và họp cuối tuần 15 phút ạ",
+      "submittedAt": "2026-12-04T11:20:09.424Z",
       "tasks": [
         {
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "title": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins",
           "progress": "90%",
-          "timeSpent": "6h"
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "timeSpent": "6h",
+          "title": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins"
         }
       ],
-      "message": "Em sửa nội bộ SN 50 trong 1.5h, sửa SN 49 trong 15 phút và họp cuối tuần 15 phút ạ"
+      "userId": "ou_e0897ef23f084625d708cd50c16468db"
     }
   ]
 }
