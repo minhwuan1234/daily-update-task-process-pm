@@ -1,75 +1,19 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "responses": [
     {
-      "date": "2026-12-03",
-      "message": "",
-      "submittedAt": "2026-12-03T10:49:56.122Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-04T11:20:09.424Z",
+      "date": "2026-12-04",
       "tasks": [
         {
-          "progress": "60%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 6 ~6.5 mins (3.25)"
-        }
-      ],
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
-    },
-    {
-      "date": "2026-12-03",
-      "message": "2h sÃÂ¡ÃÂ»ÃÂ­a PANDA info\n1h sÃÂ¡ÃÂ»ÃÂ­a UV linkedin phase 1 - post 2 (giannan)",
-      "submittedAt": "2026-12-03T11:07:26.916Z",
-      "tasks": [
-        {
-          "progress": "70%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "5h",
-          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (0.5)+"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-03",
-      "message": "OKR (3h)",
-      "submittedAt": "2026-12-03T11:17:33.937Z",
-      "tasks": [
-        {
-          "progress": "30%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "5h",
-          "title": "KCL: Giant Panda anim (1.5)"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-03",
-      "message": "em sá»­a ná»i bá» SN 49 trong 0.5h áº¡",
-      "submittedAt": "2026-12-03T14:07:48.103Z",
-      "tasks": [
-        {
-          "progress": "50%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "7.5h",
-          "title": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins"
+          "title": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins",
+          "progress": "90%",
+          "timeSpent": "6h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-03",
-      "message": "4h CSL, 1h Cengage vid 3 fix",
-      "submittedAt": "2026-12-03T15:51:48.352Z",
-      "tasks": [
-        {
-          "progress": "20%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "3h",
-          "title": "Cengage: Video 5 ~7 mins (3.5)"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": "Em sửa nội bộ SN 50 trong 1.5h, sửa SN 49 trong 15 phút và họp cuối tuần 15 phút ạ"
     }
   ]
 }
