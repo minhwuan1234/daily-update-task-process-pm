@@ -1,67 +1,19 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "responses": [
     {
-      "date": "2026-12-04",
-      "message": "Em sÃÂ¡ÃÂ»ÃÂ­a nÃÂ¡ÃÂ»ÃÂi bÃÂ¡ÃÂ»ÃÂ SN 50 trong 1.5h, sÃÂ¡ÃÂ»ÃÂ­a SN 49 trong 15 phÃÂÃÂºt vÃÂÃÂ  hÃÂ¡ÃÂ»ÃÂp cuÃÂ¡ÃÂ»ÃÂi tuÃÂ¡ÃÂºÃÂ§n 15 phÃÂÃÂºt ÃÂ¡ÃÂºÃÂ¡",
-      "submittedAt": "2026-12-04T11:20:09.424Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-07T10:47:24.210Z",
+      "date": "2026-12-07",
       "tasks": [
         {
-          "progress": "90%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "6h",
-          "title": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "",
-      "submittedAt": "2026-12-04T11:20:30.191Z",
-      "tasks": [
-        {
-          "progress": "80%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "8h",
-          "title": "KCL: Giant Panda anim (1.5)"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "cÃ²n láº¡i lÃ  há»p vá»i chÆ¡i áº¡ há»",
-      "submittedAt": "2026-12-04T11:23:33.524Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4h",
-          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (1.5)"
-        },
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "timeSpent": "2h",
-          "title": "UV Smart: post 4 - phase 1 (2 opts)\n\nDue: anim 11/12"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-04",
-      "message": "0,5h hop team",
-      "submittedAt": "2026-12-04T13:37:31.272Z",
-      "tasks": [
-        {
+          "title": "RnD: AI experiment",
           "progress": "50%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "7.5h",
-          "title": "Cengage: Video 5 ~7 mins (3.5)"
+          "timeSpent": "6.5h"
         }
       ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": "Em làm nốt SN 52 trong 1h, sửa SN 50 trong 15 phút và họp đầu tuần 15 phút ạ"
     }
   ]
 }
