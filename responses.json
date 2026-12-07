@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-07",
-      "message": "Em làm nốt SN 52 trong 1h, sửa SN 50 trong 15 phút và họp đầu tuần 15 phút ạ",
+      "message": "Em lÃ m ná»t SN 52 trong 1h, sá»­a SN 50 trong 15 phÃºt vÃ  há»p Äáº§u tuáº§n 15 phÃºt áº¡",
       "submittedAt": "2026-12-07T10:47:24.210Z",
       "tasks": [
         {
@@ -14,6 +14,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-07T11:14:58.132Z",
+      "date": "2026-12-07",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 7 ~8 mins (4)",
+          "progress": "30%",
+          "timeSpent": "6.5h"
+        }
+      ],
+      "message": "30p sửa UV\n45p họp"
     }
   ]
 }
