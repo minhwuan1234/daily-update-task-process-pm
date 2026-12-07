@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-07",
-      "message": "Em lÃ m ná»t SN 52 trong 1h, sá»­a SN 50 trong 15 phÃºt vÃ  há»p Äáº§u tuáº§n 15 phÃºt áº¡",
+      "message": "Em lÃÂ m nÃ¡Â»Ât SN 52 trong 1h, sÃ¡Â»Â­a SN 50 trong 15 phÃÂºt vÃÂ  hÃ¡Â»Âp ÃÂÃ¡ÂºÂ§u tuÃ¡ÂºÂ§n 15 phÃÂºt Ã¡ÂºÂ¡",
       "submittedAt": "2026-12-07T10:47:24.210Z",
       "tasks": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-07",
-      "message": "30p sửa UV\n45p họp",
+      "message": "30p sá»­a UV\n45p há»p",
       "submittedAt": "2026-12-07T11:14:58.132Z",
       "tasks": [
         {
@@ -28,6 +28,20 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-07T11:16:33.182Z",
+      "date": "2026-12-07",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins",
+          "progress": "20%",
+          "timeSpent": "4.5h"
+        }
+      ],
+      "message": "- Giant Panda (3.5h)"
     }
   ]
 }
