@@ -2,18 +2,18 @@
   "date": "2026-12-07",
   "responses": [
     {
-      "userId": "ou_e0897ef23f084625d708cd50c16468db",
-      "submittedAt": "2026-12-07T10:47:24.210Z",
       "date": "2026-12-07",
+      "message": "Em làm nốt SN 52 trong 1h, sửa SN 50 trong 15 phút và họp đầu tuần 15 phút ạ",
+      "submittedAt": "2026-12-07T10:47:24.210Z",
       "tasks": [
         {
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "title": "RnD: AI experiment",
           "progress": "50%",
-          "timeSpent": "6.5h"
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "timeSpent": "6.5h",
+          "title": "RnD: AI experiment"
         }
       ],
-      "message": "Em làm nốt SN 52 trong 1h, sửa SN 50 trong 15 phút và họp đầu tuần 15 phút ạ"
+      "userId": "ou_e0897ef23f084625d708cd50c16468db"
     }
   ]
 }
