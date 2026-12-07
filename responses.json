@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-07",
-      "message": "Em lÃÂ m nÃ¡Â»Ât SN 52 trong 1h, sÃ¡Â»Â­a SN 50 trong 15 phÃÂºt vÃÂ  hÃ¡Â»Âp ÃÂÃ¡ÂºÂ§u tuÃ¡ÂºÂ§n 15 phÃÂºt Ã¡ÂºÂ¡",
+      "message": "Em lÃÂÃÂ m nÃÂ¡ÃÂ»ÃÂt SN 52 trong 1h, sÃÂ¡ÃÂ»ÃÂ­a SN 50 trong 15 phÃÂÃÂºt vÃÂÃÂ  hÃÂ¡ÃÂ»ÃÂp ÃÂÃÂÃÂ¡ÃÂºÃÂ§u tuÃÂ¡ÃÂºÃÂ§n 15 phÃÂÃÂºt ÃÂ¡ÃÂºÃÂ¡",
       "submittedAt": "2026-12-07T10:47:24.210Z",
       "tasks": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-07",
-      "message": "30p sá»­a UV\n45p há»p",
+      "message": "30p sÃ¡Â»Â­a UV\n45p hÃ¡Â»Âp",
       "submittedAt": "2026-12-07T11:14:58.132Z",
       "tasks": [
         {
@@ -42,6 +42,20 @@
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-07T15:49:12.756Z",
+      "date": "2026-12-07",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "Cengage: Video 5 ~7 mins (3.5) tiếp",
+          "progress": "80%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
