@@ -1,19 +1,14 @@
 {
-  "date": "4-Dec",
-  "generatedAt": "2026-12-04T10:46:54.169Z",
+  "date": "7-Dec",
+  "generatedAt": "2026-12-07T10:45:08.451Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "4-Dec",
-          "dueDate": "11/12",
-          "task": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (1.5)"
-        },
-        {
-          "date": "4-Dec",
-          "dueDate": null,
-          "task": "UV Smart: post 4 - phase 1 (2 opts)\n\nDue: anim 11/12"
+          "date": "7-Dec",
+          "dueDate": "17/12",
+          "task": "Cengage: Video 7 ~8 mins (4)"
         }
       ]
     },
@@ -21,9 +16,9 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "4-Dec",
-          "dueDate": "10/12",
-          "task": "Cengage: Video 6 ~6.5 mins (3.25)"
+          "date": "7-Dec",
+          "dueDate": "18/12",
+          "task": "SN Priority: 53. Sepsis Nursing Interventions: What to Do First ~7 mins"
         }
       ]
     },
@@ -31,9 +26,9 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "4-Dec",
-          "dueDate": "18/12",
-          "task": "SN Priority: 52. Sepsis Pathophysiology Made Easy: What Happens in the Body ~6 mins"
+          "date": "7-Dec",
+          "dueDate": null,
+          "task": "RnD: AI experiment"
         }
       ]
     },
@@ -41,9 +36,14 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "4-Dec",
+          "date": "7-Dec",
           "dueDate": "11/12",
           "task": "SN Priority: 48. Priority Nursing Actions During an MI  ~8 mins (2)"
+        },
+        {
+          "date": "7-Dec",
+          "dueDate": "11/12",
+          "task": "SN Priority: 49. Post‑MI Complications Nursing Students Must Know ~13 mins  (3)"
         }
       ]
     },
@@ -51,9 +51,9 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "4-Dec",
-          "dueDate": "10/12",
-          "task": "KCL: Giant Panda anim (1.5)"
+          "date": "7-Dec",
+          "dueDate": "18/12",
+          "task": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins"
         }
       ]
     },
@@ -61,9 +61,9 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "4-Dec",
+          "date": "7-Dec",
           "dueDate": "10/12",
-          "task": "Cengage: Video 5 ~7 mins (3.5)"
+          "task": "Cengage: Video 5 ~7 mins (3.5) tiếp"
         }
       ]
     }
