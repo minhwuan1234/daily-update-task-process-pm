@@ -1,61 +1,19 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "responses": [
     {
-      "date": "2026-12-07",
-      "message": "Em lÃÂÃÂ m nÃÂ¡ÃÂ»ÃÂt SN 52 trong 1h, sÃÂ¡ÃÂ»ÃÂ­a SN 50 trong 15 phÃÂÃÂºt vÃÂÃÂ  hÃÂ¡ÃÂ»ÃÂp ÃÂÃÂÃÂ¡ÃÂºÃÂ§u tuÃÂ¡ÃÂºÃÂ§n 15 phÃÂÃÂºt ÃÂ¡ÃÂºÃÂ¡",
-      "submittedAt": "2026-12-07T10:47:24.210Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-08T10:46:09.878Z",
+      "date": "2026-12-08",
       "tasks": [
         {
-          "progress": "50%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "6.5h",
-          "title": "RnD: AI experiment"
+          "title": "RnD: AI experiment",
+          "progress": "60%",
+          "timeSpent": "8h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-07",
-      "message": "30p sÃ¡Â»Â­a UV\n45p hÃ¡Â»Âp",
-      "submittedAt": "2026-12-07T11:14:58.132Z",
-      "tasks": [
-        {
-          "progress": "30%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "6.5h",
-          "title": "Cengage: Video 7 ~8 mins (4)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-07",
-      "message": "- Giant Panda (3.5h)",
-      "submittedAt": "2026-12-07T11:16:33.182Z",
-      "tasks": [
-        {
-          "progress": "20%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "4.5h",
-          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-07",
-      "message": "",
-      "submittedAt": "2026-12-07T15:49:12.756Z",
-      "tasks": [
-        {
-          "progress": "80%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 5 ~7 mins (3.5) tiếp"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": ""
     }
   ]
 }
