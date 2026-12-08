@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-08",
-      "message": "~1h cengage 7 (tiếp)\ncòn lại sửa các thứ IHF + UV linkedin post + cengage chap 1 2",
+      "message": "~1h cengage 7 (tiáº¿p)\ncÃ²n láº¡i sá»­a cÃ¡c thá»© IHF + UV linkedin post + cengage chap 1 2",
       "submittedAt": "2026-12-08T10:48:25.950Z",
       "tasks": [
         {
@@ -28,6 +28,20 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-08T10:59:05.125Z",
+      "date": "2026-12-08",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins",
+          "progress": "70%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
