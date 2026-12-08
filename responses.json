@@ -58,18 +58,18 @@
       "userId": "ou_8bc85db08b634120548400c90c38d7c1"
     },
     {
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
-      "submittedAt": "2026-12-08T15:47:07.112Z",
       "date": "2026-12-08",
+      "message": "0,5h fix CSL",
+      "submittedAt": "2026-12-08T15:47:07.112Z",
       "tasks": [
         {
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "title": "Cengage: Video 5 ~7 mins (3.5) tiếp",
           "progress": "100%",
-          "timeSpent": "7.5h"
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "timeSpent": "7.5h",
+          "title": "Cengage: Video 5 ~7 mins (3.5) tiếp"
         }
       ],
-      "message": "0,5h fix CSL"
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
     }
   ]
 }
