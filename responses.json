@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-08",
-      "message": "~1h cengage 7 (tiáº¿p)\ncÃ²n láº¡i sá»­a cÃ¡c thá»© IHF + UV linkedin post + cengage chap 1 2",
+      "message": "~1h cengage 7 (tiÃ¡ÂºÂ¿p)\ncÃÂ²n lÃ¡ÂºÂ¡i sÃ¡Â»Â­a cÃÂ¡c thÃ¡Â»Â© IHF + UV linkedin post + cengage chap 1 2",
       "submittedAt": "2026-12-08T10:48:25.950Z",
       "tasks": [
         {
@@ -42,6 +42,20 @@
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-08T11:54:40.733Z",
+      "date": "2026-12-08",
+      "tasks": [
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "SN Priority: 53. Sepsis Nursing Interventions: What to Do First ~7 mins",
+          "progress": "80%",
+          "timeSpent": "6h"
+        }
+      ],
+      "message": "Sửa cengage chap 3 1h\nLàm Mitrade one-pager 1h"
     }
   ]
 }
