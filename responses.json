@@ -14,6 +14,20 @@
         }
       ],
       "message": ""
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-08T10:48:25.950Z",
+      "date": "2026-12-08",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "UV Smart: 4th Dec requests",
+          "progress": "100%",
+          "timeSpent": "4.5h"
+        }
+      ],
+      "message": "~1h cengage 7 (tiếp)\ncòn lại sửa các thứ IHF + UV linkedin post + cengage chap 1 2"
     }
   ]
 }
