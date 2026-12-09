@@ -23,7 +23,7 @@
     },
     {
       "date": "2026-12-09",
-      "message": "Sá»­a Cengage Chapter 01 (1h)",
+      "message": "SÃ¡Â»Â­a Cengage Chapter 01 (1h)",
       "submittedAt": "2026-12-09T10:58:33.163Z",
       "tasks": [
         {
@@ -48,6 +48,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-09T11:23:28.757Z",
+      "date": "2026-12-09",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "UV Smart: D60 product images update (20 cái ảnh)",
+          "progress": "100%",
+          "timeSpent": "7.5h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
