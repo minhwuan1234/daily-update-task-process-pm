@@ -22,18 +22,18 @@
       "message": ""
     },
     {
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-09T10:58:33.163Z",
       "date": "2026-12-09",
+      "message": "Sửa Cengage Chapter 01 (1h)",
+      "submittedAt": "2026-12-09T10:58:33.163Z",
       "tasks": [
         {
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins",
           "progress": "100%",
-          "timeSpent": "7h"
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "timeSpent": "7h",
+          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins"
         }
       ],
-      "message": "Sửa Cengage Chapter 01 (1h)"
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     }
   ]
 }
