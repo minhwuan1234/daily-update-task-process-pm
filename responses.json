@@ -1,75 +1,25 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "responses": [
     {
-      "userId": "ou_e0897ef23f084625d708cd50c16468db",
-      "submittedAt": "2026-12-08T10:46:09.878Z",
-      "date": "2026-12-08",
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-09T10:47:52.423Z",
+      "date": "2026-12-09",
       "tasks": [
         {
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "title": "RnD: AI experiment",
-          "progress": "60%",
-          "timeSpent": "8h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "SN Priority: 53. Sepsis Nursing Interventions: What to Do First ~7 mins",
+          "progress": "100%",
+          "timeSpent": "4h"
+        },
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "title": "Ladybird: Moodboard (1)",
+          "progress": "50%",
+          "timeSpent": "4h"
         }
       ],
       "message": ""
-    },
-    {
-      "date": "2026-12-08",
-      "message": "~1h cengage 7 (tiÃÂ¡ÃÂºÃÂ¿p)\ncÃÂÃÂ²n lÃÂ¡ÃÂºÃÂ¡i sÃÂ¡ÃÂ»ÃÂ­a cÃÂÃÂ¡c thÃÂ¡ÃÂ»ÃÂ© IHF + UV linkedin post + cengage chap 1 2",
-      "submittedAt": "2026-12-08T10:48:25.950Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4.5h",
-          "title": "UV Smart: 4th Dec requests"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-08",
-      "message": "",
-      "submittedAt": "2026-12-08T10:59:05.125Z",
-      "tasks": [
-        {
-          "progress": "70%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "8h",
-          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-08",
-      "message": "Sá»­a cengage chap 3 1h\nLÃ m Mitrade one-pager 1h",
-      "submittedAt": "2026-12-08T11:54:40.733Z",
-      "tasks": [
-        {
-          "progress": "80%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "timeSpent": "6h",
-          "title": "SN Priority: 53. Sepsis Nursing Interventions: What to Do First ~7 mins"
-        }
-      ],
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
-    },
-    {
-      "date": "2026-12-08",
-      "message": "0,5h fix CSL",
-      "submittedAt": "2026-12-08T15:47:07.112Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "7.5h",
-          "title": "Cengage: Video 5 ~7 mins (3.5) tiếp"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
     }
   ]
 }
