@@ -23,7 +23,7 @@
     },
     {
       "date": "2026-12-09",
-      "message": "SÃ¡Â»Â­a Cengage Chapter 01 (1h)",
+      "message": "SÃÂ¡ÃÂ»ÃÂ­a Cengage Chapter 01 (1h)",
       "submittedAt": "2026-12-09T10:58:33.163Z",
       "tasks": [
         {
@@ -58,10 +58,24 @@
           "progress": "100%",
           "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
           "timeSpent": "7.5h",
-          "title": "UV Smart: D60 product images update (20 cái ảnh)"
+          "title": "UV Smart: D60 product images update (20 cÃ¡i áº£nh)"
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-09T15:43:33.080Z",
+      "date": "2026-12-09",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "Cengage: Video 6 ~6.5 mins (3.25)",
+          "progress": "50%",
+          "timeSpent": "5h"
+        }
+      ],
+      "message": "1,5h fix cengage 3 (khach), 1h fix cengage 5, 0,5h fix csl"
     }
   ]
 }
