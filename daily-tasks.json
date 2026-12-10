@@ -1,14 +1,14 @@
 {
-  "date": "9-Dec",
-  "generatedAt": "2026-12-09T10:45:10.362Z",
+  "date": "10-Dec",
+  "generatedAt": "2026-12-10T10:45:07.620Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "9-Dec",
-          "dueDate": "9/12",
-          "task": "UV Smart: D60 product images update (20 cái ảnh)"
+          "date": "10-Dec",
+          "dueDate": "17/12",
+          "task": "Cengage: Video 7 ~8 mins (4)"
         }
       ]
     },
@@ -16,14 +16,9 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "9-Dec",
-          "dueDate": "18/12",
-          "task": "SN Priority: 53. Sepsis Nursing Interventions: What to Do First ~7 mins"
-        },
-        {
-          "date": "9-Dec",
-          "dueDate": null,
-          "task": "Ladybird: Moodboard (1)"
+          "date": "10-Dec",
+          "dueDate": "8/1",
+          "task": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
         }
       ]
     },
@@ -31,9 +26,9 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "9-Dec",
-          "dueDate": null,
-          "task": "RnD: AI experiment"
+          "date": "10-Dec",
+          "dueDate": "15/1",
+          "task": "SN Priority: 55. When It Becomes Septic Shock ~6 mins"
         }
       ]
     },
@@ -41,14 +36,9 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "9-Dec",
+          "date": "10-Dec",
           "dueDate": null,
           "task": "RnD: AI experiment"
-        },
-        {
-          "date": "9-Dec",
-          "dueDate": "11/12",
-          "task": "SN Priority: 49. Post‑MI Complications Nursing Students Must Know ~13 mins  (3)"
         }
       ]
     },
@@ -56,9 +46,9 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "9-Dec",
-          "dueDate": "18/12",
-          "task": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins"
+          "date": "10-Dec",
+          "dueDate": null,
+          "task": "OKR: Personal project: Improve anim quality"
         }
       ]
     },
@@ -66,7 +56,7 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "9-Dec",
+          "date": "10-Dec",
           "dueDate": "17/12",
           "task": "Cengage: Video 6 ~6.5 mins (3.25)"
         }
@@ -74,5 +64,5 @@
     }
   ],
   "totalMembers": 6,
-  "totalTasks": 8
+  "totalTasks": 6
 }
