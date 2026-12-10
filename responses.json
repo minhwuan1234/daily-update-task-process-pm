@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-10",
-      "message": "em lÃ m workshop SN 30 phÃºt áº¡",
+      "message": "em lÃÂ m workshop SN 30 phÃÂºt Ã¡ÂºÂ¡",
       "submittedAt": "2026-12-10T10:46:08.809Z",
       "tasks": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-10",
-      "message": "Sửa Cengage chapter 01 (4.5h)",
+      "message": "Sá»­a Cengage chapter 01 (4.5h)",
       "submittedAt": "2026-12-10T10:57:52.107Z",
       "tasks": [
         {
@@ -28,6 +28,20 @@
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-10T11:21:15.878Z",
+      "date": "2026-12-10",
+      "tasks": [
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins",
+          "progress": "40%",
+          "timeSpent": "7.5h"
+        }
+      ],
+      "message": "nghe thế anh giới thiệu tool mới 30p"
     }
   ]
 }
