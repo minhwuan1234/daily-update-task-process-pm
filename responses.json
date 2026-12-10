@@ -16,18 +16,18 @@
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
     },
     {
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-10T10:57:52.107Z",
       "date": "2026-12-10",
+      "message": "Sửa Cengage chapter 01 (4.5h)",
+      "submittedAt": "2026-12-10T10:57:52.107Z",
       "tasks": [
         {
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "title": "OKR: Personal project: Improve anim quality",
           "progress": "90%",
-          "timeSpent": "3.5h"
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "timeSpent": "3.5h",
+          "title": "OKR: Personal project: Improve anim quality"
         }
       ],
-      "message": "Sửa Cengage chapter 01 (4.5h)"
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     }
   ]
 }
