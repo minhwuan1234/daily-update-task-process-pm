@@ -58,18 +58,18 @@
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     },
     {
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
-      "submittedAt": "2026-12-10T16:03:21.751Z",
       "date": "2026-12-10",
+      "message": "",
+      "submittedAt": "2026-12-10T16:03:21.751Z",
       "tasks": [
         {
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "title": "Cengage: Video 6 ~6.5 mins (3.25)",
           "progress": "70%",
-          "timeSpent": "8h"
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "timeSpent": "8h",
+          "title": "Cengage: Video 6 ~6.5 mins (3.25)"
         }
       ],
-      "message": ""
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
     }
   ]
 }
