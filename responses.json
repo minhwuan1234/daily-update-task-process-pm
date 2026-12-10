@@ -1,81 +1,19 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "responses": [
     {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-09T10:47:52.423Z",
-      "date": "2026-12-09",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-10T10:46:08.809Z",
+      "date": "2026-12-10",
       "tasks": [
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "SN Priority: 53. Sepsis Nursing Interventions: What to Do First ~7 mins",
-          "progress": "100%",
-          "timeSpent": "4h"
-        },
-        {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "title": "Ladybird: Moodboard (1)",
-          "progress": "50%",
-          "timeSpent": "4h"
-        }
-      ],
-      "message": ""
-    },
-    {
-      "date": "2026-12-09",
-      "message": "SÃÂ¡ÃÂ»ÃÂ­a Cengage Chapter 01 (1h)",
-      "submittedAt": "2026-12-09T10:58:33.163Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "7h",
-          "title": "SN Priority: 50. NCLEX MI Questions Nursing Students Miss ~13 mins"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-09",
-      "message": "",
-      "submittedAt": "2026-12-09T11:00:53.995Z",
-      "tasks": [
-        {
-          "progress": "70%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "8h",
-          "title": "RnD: AI experiment"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-09",
-      "message": "",
-      "submittedAt": "2026-12-09T11:23:28.757Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "7.5h",
-          "title": "UV Smart: D60 product images update (20 cÃ¡i áº£nh)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
-      "submittedAt": "2026-12-09T15:43:33.080Z",
-      "date": "2026-12-09",
-      "tasks": [
-        {
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "title": "Cengage: Video 6 ~6.5 mins (3.25)",
+          "title": "SN Priority: 55. When It Becomes Septic Shock ~6 mins",
           "progress": "50%",
-          "timeSpent": "5h"
+          "timeSpent": "7.5h"
         }
       ],
-      "message": "1,5h fix cengage 3 (khach), 1h fix cengage 5, 0,5h fix csl"
+      "message": "em làm workshop SN 30 phút ạ"
     }
   ]
 }
