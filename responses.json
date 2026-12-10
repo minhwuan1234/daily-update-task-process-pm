@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-10",
-      "message": "em lÃÂ m workshop SN 30 phÃÂºt Ã¡ÂºÂ¡",
+      "message": "em lÃÂÃÂ m workshop SN 30 phÃÂÃÂºt ÃÂ¡ÃÂºÃÂ¡",
       "submittedAt": "2026-12-10T10:46:08.809Z",
       "tasks": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-10",
-      "message": "Sá»­a Cengage chapter 01 (4.5h)",
+      "message": "SÃ¡Â»Â­a Cengage chapter 01 (4.5h)",
       "submittedAt": "2026-12-10T10:57:52.107Z",
       "tasks": [
         {
@@ -31,7 +31,7 @@
     },
     {
       "date": "2026-12-10",
-      "message": "nghe thế anh giới thiệu tool mới 30p",
+      "message": "nghe tháº¿ anh giá»i thiá»u tool má»i 30p",
       "submittedAt": "2026-12-10T11:21:15.878Z",
       "tasks": [
         {
@@ -42,6 +42,20 @@
         }
       ],
       "userId": "ou_8bc85db08b634120548400c90c38d7c1"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-10T11:21:58.514Z",
+      "date": "2026-12-10",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 7 ~8 mins (4)",
+          "progress": "100%",
+          "timeSpent": "—"
+        }
+      ],
+      "message": "0,5 off\n1h sửa UV lẫy\n15p lồng screen UV\n30p tổng hợp nhân vật CSL M8\n30p họp illus AI\ncòn lại cengage 7"
     }
   ]
 }
