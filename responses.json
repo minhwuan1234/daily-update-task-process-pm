@@ -30,18 +30,18 @@
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     },
     {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-10T11:21:15.878Z",
       "date": "2026-12-10",
+      "message": "nghe thế anh giới thiệu tool mới 30p",
+      "submittedAt": "2026-12-10T11:21:15.878Z",
       "tasks": [
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins",
           "progress": "40%",
-          "timeSpent": "7.5h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "timeSpent": "7.5h",
+          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
         }
       ],
-      "message": "nghe thế anh giới thiệu tool mới 30p"
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
     }
   ]
 }
