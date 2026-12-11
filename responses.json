@@ -1,75 +1,19 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "responses": [
     {
-      "date": "2026-12-10",
-      "message": "em lÃÂÃÂÃÂÃÂ m workshop SN 30 phÃÂÃÂÃÂÃÂºt ÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ¡",
-      "submittedAt": "2026-12-10T10:46:08.809Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-11T10:46:37.775Z",
+      "date": "2026-12-11",
       "tasks": [
         {
-          "progress": "50%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "7.5h",
-          "title": "SN Priority: 55. When It Becomes Septic Shock ~6 mins"
+          "title": "SN Priority: 55. When It Becomes Septic Shock ~6 mins",
+          "progress": "80%",
+          "timeSpent": "5h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-10",
-      "message": "SÃÂ¡ÃÂ»ÃÂ­a Cengage chapter 01 (4.5h)",
-      "submittedAt": "2026-12-10T10:57:52.107Z",
-      "tasks": [
-        {
-          "progress": "90%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "3.5h",
-          "title": "OKR: Personal project: Improve anim quality"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-10",
-      "message": "nghe thÃ¡ÂºÂ¿ anh giÃ¡Â»Âi thiÃ¡Â»Âu tool mÃ¡Â»Âi 30p",
-      "submittedAt": "2026-12-10T11:21:15.878Z",
-      "tasks": [
-        {
-          "progress": "40%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "timeSpent": "7.5h",
-          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
-        }
-      ],
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
-    },
-    {
-      "date": "2026-12-10",
-      "message": "0,5 off\n1h sá»­a UV láº«y\n15p lá»ng screen UV\n30p tá»ng há»£p nhÃ¢n váº­t CSL M8\n30p há»p illus AI\ncÃ²n láº¡i cengage 7",
-      "submittedAt": "2026-12-10T11:21:58.514Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "â",
-          "title": "Cengage: Video 7 ~8 mins (4)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-10",
-      "message": "",
-      "submittedAt": "2026-12-10T16:03:21.751Z",
-      "tasks": [
-        {
-          "progress": "70%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 6 ~6.5 mins (3.25)"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": "Em sửa nội bộ SN 52 hết 3h ạ"
     }
   ]
 }
