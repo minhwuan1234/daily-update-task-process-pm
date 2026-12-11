@@ -1,14 +1,19 @@
 {
-  "date": "10-Dec",
-  "generatedAt": "2026-12-10T10:45:07.620Z",
+  "date": "11-Dec",
+  "generatedAt": "2026-12-11T10:45:08.983Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "10-Dec",
-          "dueDate": "17/12",
-          "task": "Cengage: Video 7 ~8 mins (4)"
+          "date": "11-Dec",
+          "dueDate": null,
+          "task": "fix PANDA infographic + illustration"
+        },
+        {
+          "date": "11-Dec",
+          "dueDate": "21/12",
+          "task": "UV Smart: post 1 - phase 2 (6 opts)"
         }
       ]
     },
@@ -16,7 +21,7 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "10-Dec",
+          "date": "11-Dec",
           "dueDate": "8/1",
           "task": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
         }
@@ -26,7 +31,7 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "10-Dec",
+          "date": "11-Dec",
           "dueDate": "15/1",
           "task": "SN Priority: 55. When It Becomes Septic Shock ~6 mins"
         }
@@ -36,9 +41,9 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "10-Dec",
+          "date": "11-Dec",
           "dueDate": null,
-          "task": "RnD: AI experiment"
+          "task": "SN community: cutting videos"
         }
       ]
     },
@@ -46,9 +51,14 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "10-Dec",
+          "date": "11-Dec",
           "dueDate": null,
           "task": "OKR: Personal project: Improve anim quality"
+        },
+        {
+          "date": "11-Dec",
+          "dueDate": null,
+          "task": "SN community: cutting videos"
         }
       ]
     },
@@ -56,7 +66,7 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "10-Dec",
+          "date": "11-Dec",
           "dueDate": "17/12",
           "task": "Cengage: Video 6 ~6.5 mins (3.25)"
         }
@@ -64,5 +74,5 @@
     }
   ],
   "totalMembers": 6,
-  "totalTasks": 6
+  "totalTasks": 8
 }
