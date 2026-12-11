@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-11",
-      "message": "Em sá»­a ná»i bá» SN 52 háº¿t 3h áº¡",
+      "message": "Em sÃ¡Â»Â­a nÃ¡Â»Âi bÃ¡Â»Â SN 52 hÃ¡ÂºÂ¿t 3h Ã¡ÂºÂ¡",
       "submittedAt": "2026-12-11T10:46:37.775Z",
       "tasks": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-11",
-      "message": "UV data claim sửa ~1,5h",
+      "message": "UV data claim sá»­a ~1,5h",
       "submittedAt": "2026-12-11T10:49:38.718Z",
       "tasks": [
         {
@@ -34,6 +34,26 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-11T11:17:19.855Z",
+      "date": "2026-12-11",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "OKR: Personal project: Improve anim quality",
+          "progress": "90%",
+          "timeSpent": "6h"
+        },
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-1",
+          "title": "SN community: cutting videos",
+          "progress": "100%",
+          "timeSpent": "2h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
