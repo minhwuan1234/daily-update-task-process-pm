@@ -16,24 +16,24 @@
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
     },
     {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-11T10:49:38.718Z",
       "date": "2026-12-11",
+      "message": "UV data claim sửa ~1,5h",
+      "submittedAt": "2026-12-11T10:49:38.718Z",
       "tasks": [
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "fix PANDA infographic + illustration",
           "progress": "100%",
-          "timeSpent": "1.5h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "timeSpent": "1.5h",
+          "title": "fix PANDA infographic + illustration"
         },
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "title": "UV Smart: post 1 - phase 2 (6 opts)",
           "progress": "100%",
-          "timeSpent": "4h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
+          "timeSpent": "4h",
+          "title": "UV Smart: post 1 - phase 2 (6 opts)"
         }
       ],
-      "message": "UV data claim sửa ~1,5h"
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     }
   ]
 }
