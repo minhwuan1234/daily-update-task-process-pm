@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-11",
-      "message": "Em sÃ¡Â»Â­a nÃ¡Â»Âi bÃ¡Â»Â SN 52 hÃ¡ÂºÂ¿t 3h Ã¡ÂºÂ¡",
+      "message": "Em sÃÂ¡ÃÂ»ÃÂ­a nÃÂ¡ÃÂ»ÃÂi bÃÂ¡ÃÂ»ÃÂ SN 52 hÃÂ¡ÃÂºÃÂ¿t 3h ÃÂ¡ÃÂºÃÂ¡",
       "submittedAt": "2026-12-11T10:46:37.775Z",
       "tasks": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-11",
-      "message": "UV data claim sá»­a ~1,5h",
+      "message": "UV data claim sÃ¡Â»Â­a ~1,5h",
       "submittedAt": "2026-12-11T10:49:38.718Z",
       "tasks": [
         {
@@ -54,6 +54,20 @@
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-11T13:19:02.462Z",
+      "date": "2026-12-11",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "Cengage: Video 6 ~6.5 mins (3.25)",
+          "progress": "100%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
