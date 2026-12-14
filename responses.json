@@ -2,18 +2,18 @@
   "date": "2026-12-14",
   "responses": [
     {
-      "userId": "ou_e0897ef23f084625d708cd50c16468db",
-      "submittedAt": "2026-12-14T11:01:34.547Z",
       "date": "2026-12-14",
+      "message": "em họp đầu tuần 15 phút và làm nốt SN 55 trong 0.5h ạ",
+      "submittedAt": "2026-12-14T11:01:34.547Z",
       "tasks": [
         {
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "title": "RnD: AI experiment",
           "progress": "70%",
-          "timeSpent": "7h"
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "timeSpent": "7h",
+          "title": "RnD: AI experiment"
         }
       ],
-      "message": "em họp đầu tuần 15 phút và làm nốt SN 55 trong 0.5h ạ"
+      "userId": "ou_e0897ef23f084625d708cd50c16468db"
     }
   ]
 }
