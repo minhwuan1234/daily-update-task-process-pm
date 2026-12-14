@@ -30,18 +30,18 @@
       "message": "OKR (8h)"
     },
     {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-14T11:14:04.257Z",
       "date": "2026-12-14",
+      "message": "còn lại sửa các kiểu UV\nhọp 45p đầu giờ nữa",
+      "submittedAt": "2026-12-14T11:14:04.257Z",
       "tasks": [
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "Cengage: Video 8 ~10 mins (5)",
           "progress": "10%",
-          "timeSpent": "3h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "timeSpent": "3h",
+          "title": "Cengage: Video 8 ~10 mins (5)"
         }
       ],
-      "message": "còn lại sửa các kiểu UV\nhọp 45p đầu giờ nữa"
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     }
   ]
 }
