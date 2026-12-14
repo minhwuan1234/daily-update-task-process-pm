@@ -1,73 +1,19 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "responses": [
     {
-      "date": "2026-12-11",
-      "message": "Em sÃÂ¡ÃÂ»ÃÂ­a nÃÂ¡ÃÂ»ÃÂi bÃÂ¡ÃÂ»ÃÂ SN 52 hÃÂ¡ÃÂºÃÂ¿t 3h ÃÂ¡ÃÂºÃÂ¡",
-      "submittedAt": "2026-12-11T10:46:37.775Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-14T11:01:34.547Z",
+      "date": "2026-12-14",
       "tasks": [
         {
-          "progress": "80%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "5h",
-          "title": "SN Priority: 55. When It Becomes Septic Shock ~6 mins"
+          "title": "RnD: AI experiment",
+          "progress": "70%",
+          "timeSpent": "7h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-11",
-      "message": "UV data claim sÃ¡Â»Â­a ~1,5h",
-      "submittedAt": "2026-12-11T10:49:38.718Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "1.5h",
-          "title": "fix PANDA infographic + illustration"
-        },
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "timeSpent": "4h",
-          "title": "UV Smart: post 1 - phase 2 (6 opts)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-11",
-      "message": "",
-      "submittedAt": "2026-12-11T11:17:19.855Z",
-      "tasks": [
-        {
-          "progress": "90%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "6h",
-          "title": "OKR: Personal project: Improve anim quality"
-        },
-        {
-          "progress": "100%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-1",
-          "timeSpent": "2h",
-          "title": "SN community: cutting videos"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
-      "submittedAt": "2026-12-11T13:19:02.462Z",
-      "date": "2026-12-11",
-      "tasks": [
-        {
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "title": "Cengage: Video 6 ~6.5 mins (3.25)",
-          "progress": "100%",
-          "timeSpent": "8h"
-        }
-      ],
-      "message": ""
+      "message": "em họp đầu tuần 15 phút và làm nốt SN 55 trong 0.5h ạ"
     }
   ]
 }
