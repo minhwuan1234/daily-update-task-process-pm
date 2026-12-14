@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-14",
-      "message": "em hÃÂ¡ÃÂ»ÃÂp ÃÂÃÂÃÂ¡ÃÂºÃÂ§u tuÃÂ¡ÃÂºÃÂ§n 15 phÃÂÃÂºt vÃÂÃÂ  lÃÂÃÂ m nÃÂ¡ÃÂ»ÃÂt SN 55 trong 0.5h ÃÂ¡ÃÂºÃÂ¡",
+      "message": "em hÃÂÃÂ¡ÃÂÃÂ»ÃÂÃÂp ÃÂÃÂÃÂÃÂÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ§u tuÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ§n 15 phÃÂÃÂÃÂÃÂºt vÃÂÃÂÃÂÃÂ  lÃÂÃÂÃÂÃÂ m nÃÂÃÂ¡ÃÂÃÂ»ÃÂÃÂt SN 55 trong 0.5h ÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ¡",
       "submittedAt": "2026-12-14T11:01:34.547Z",
       "tasks": [
         {
@@ -24,14 +24,14 @@
           "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
           "title": "Cengage: Video 7 ~8 mins (4)",
           "progress": "0%",
-          "timeSpent": "Ã¢ÂÂ"
+          "timeSpent": "ÃÂ¢ÃÂÃÂ"
         }
       ],
       "message": "OKR (8h)"
     },
     {
       "date": "2026-12-14",
-      "message": "cÃ²n láº¡i sá»­a cÃ¡c kiá»u UV\nhá»p 45p Äáº§u giá» ná»¯a",
+      "message": "cÃÂ²n lÃ¡ÂºÂ¡i sÃ¡Â»Â­a cÃÂ¡c kiÃ¡Â»Âu UV\nhÃ¡Â»Âp 45p ÃÂÃ¡ÂºÂ§u giÃ¡Â»Â nÃ¡Â»Â¯a",
       "submittedAt": "2026-12-14T11:14:04.257Z",
       "tasks": [
         {
@@ -45,7 +45,7 @@
     },
     {
       "date": "2026-12-14",
-      "message": "Check tốc độ SOUK bản low stimulation 30p",
+      "message": "Check tá»c Äá» SOUK báº£n low stimulation 30p",
       "submittedAt": "2026-12-14T11:16:01.218Z",
       "tasks": [
         {
@@ -62,6 +62,20 @@
         }
       ],
       "userId": "ou_8bc85db08b634120548400c90c38d7c1"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-14T15:32:20.634Z",
+      "date": "2026-12-14",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "SN community: cutting videos",
+          "progress": "100%",
+          "timeSpent": "4h"
+        }
+      ],
+      "message": "4h Test KCL giANT PANDA"
     }
   ]
 }
