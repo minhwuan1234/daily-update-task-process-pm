@@ -1,19 +1,14 @@
 {
-  "date": "11-Dec",
-  "generatedAt": "2026-12-11T10:45:08.983Z",
+  "date": "14-Dec",
+  "generatedAt": "2026-12-14T10:45:08.113Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "11-Dec",
-          "dueDate": null,
-          "task": "fix PANDA infographic + illustration"
-        },
-        {
-          "date": "11-Dec",
-          "dueDate": "21/12",
-          "task": "UV Smart: post 1 - phase 2 (6 opts)"
+          "date": "14-Dec",
+          "dueDate": "24/12",
+          "task": "Cengage: Video 8 ~10 mins (5)"
         }
       ]
     },
@@ -21,9 +16,14 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "11-Dec",
+          "date": "14-Dec",
           "dueDate": "8/1",
           "task": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
+        },
+        {
+          "date": "14-Dec",
+          "dueDate": "31/12",
+          "task": "Cengage: Video 9 ~7mins (3.5)"
         }
       ]
     },
@@ -31,9 +31,9 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "11-Dec",
-          "dueDate": "15/1",
-          "task": "SN Priority: 55. When It Becomes Septic Shock ~6 mins"
+          "date": "14-Dec",
+          "dueDate": null,
+          "task": "RnD: AI experiment"
         }
       ]
     },
@@ -41,9 +41,14 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "11-Dec",
+          "date": "14-Dec",
           "dueDate": null,
           "task": "SN community: cutting videos"
+        },
+        {
+          "date": "14-Dec",
+          "dueDate": null,
+          "task": "RnD: AI experiment"
         }
       ]
     },
@@ -51,14 +56,9 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "11-Dec",
-          "dueDate": null,
-          "task": "OKR: Personal project: Improve anim quality"
-        },
-        {
-          "date": "11-Dec",
-          "dueDate": null,
-          "task": "SN community: cutting videos"
+          "date": "14-Dec",
+          "dueDate": "24/12",
+          "task": "Cengage: Video 7 ~8 mins (4)"
         }
       ]
     },
@@ -66,13 +66,23 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "11-Dec",
-          "dueDate": "17/12",
-          "task": "Cengage: Video 6 ~6.5 mins (3.25)"
+          "date": "14-Dec",
+          "dueDate": null,
+          "task": "SN community: cutting videos"
+        }
+      ]
+    },
+    {
+      "member": "Waiting line..",
+      "tasks": [
+        {
+          "date": "14-Dec",
+          "dueDate": "4/1",
+          "task": "WWF Tonle Sap VO"
         }
       ]
     }
   ],
-  "totalMembers": 6,
-  "totalTasks": 8
+  "totalMembers": 7,
+  "totalTasks": 9
 }
