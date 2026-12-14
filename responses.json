@@ -44,24 +44,24 @@
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     },
     {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-14T11:16:01.218Z",
       "date": "2026-12-14",
+      "message": "Check tốc độ SOUK bản low stimulation 30p",
+      "submittedAt": "2026-12-14T11:16:01.218Z",
       "tasks": [
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins",
           "progress": "100%",
-          "timeSpent": "1h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "timeSpent": "1h",
+          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
         },
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "title": "Cengage: Video 9 ~7mins (3.5)",
           "progress": "30%",
-          "timeSpent": "6.5h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "timeSpent": "6.5h",
+          "title": "Cengage: Video 9 ~7mins (3.5)"
         }
       ],
-      "message": "Check tốc độ SOUK bản low stimulation 30p"
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
     }
   ]
 }
