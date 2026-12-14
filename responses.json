@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-14",
-      "message": "em há»p Äáº§u tuáº§n 15 phÃºt vÃ  lÃ m ná»t SN 55 trong 0.5h áº¡",
+      "message": "em hÃ¡Â»Âp ÃÂÃ¡ÂºÂ§u tuÃ¡ÂºÂ§n 15 phÃÂºt vÃÂ  lÃÂ m nÃ¡Â»Ât SN 55 trong 0.5h Ã¡ÂºÂ¡",
       "submittedAt": "2026-12-14T11:01:34.547Z",
       "tasks": [
         {
@@ -24,10 +24,24 @@
           "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
           "title": "Cengage: Video 7 ~8 mins (4)",
           "progress": "0%",
-          "timeSpent": "—"
+          "timeSpent": "â"
         }
       ],
       "message": "OKR (8h)"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-14T11:14:04.257Z",
+      "date": "2026-12-14",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 8 ~10 mins (5)",
+          "progress": "10%",
+          "timeSpent": "3h"
+        }
+      ],
+      "message": "còn lại sửa các kiểu UV\nhọp 45p đầu giờ nữa"
     }
   ]
 }
