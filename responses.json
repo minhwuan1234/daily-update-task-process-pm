@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-14",
-      "message": "em họp đầu tuần 15 phút và làm nốt SN 55 trong 0.5h ạ",
+      "message": "em há»p Äáº§u tuáº§n 15 phÃºt vÃ  lÃ m ná»t SN 55 trong 0.5h áº¡",
       "submittedAt": "2026-12-14T11:01:34.547Z",
       "tasks": [
         {
@@ -14,6 +14,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-14T11:09:59.568Z",
+      "date": "2026-12-14",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "Cengage: Video 7 ~8 mins (4)",
+          "progress": "0%",
+          "timeSpent": "—"
+        }
+      ],
+      "message": "OKR (8h)"
     }
   ]
 }
