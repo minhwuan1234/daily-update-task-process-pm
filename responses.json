@@ -3,7 +3,7 @@
   "responses": [
     {
       "date": "2026-12-14",
-      "message": "em hÃ¡Â»Âp ÃÂÃ¡ÂºÂ§u tuÃ¡ÂºÂ§n 15 phÃÂºt vÃÂ  lÃÂ m nÃ¡Â»Ât SN 55 trong 0.5h Ã¡ÂºÂ¡",
+      "message": "em hÃÂ¡ÃÂ»ÃÂp ÃÂÃÂÃÂ¡ÃÂºÃÂ§u tuÃÂ¡ÃÂºÃÂ§n 15 phÃÂÃÂºt vÃÂÃÂ  lÃÂÃÂ m nÃÂ¡ÃÂ»ÃÂt SN 55 trong 0.5h ÃÂ¡ÃÂºÃÂ¡",
       "submittedAt": "2026-12-14T11:01:34.547Z",
       "tasks": [
         {
@@ -24,14 +24,14 @@
           "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
           "title": "Cengage: Video 7 ~8 mins (4)",
           "progress": "0%",
-          "timeSpent": "â"
+          "timeSpent": "Ã¢ÂÂ"
         }
       ],
       "message": "OKR (8h)"
     },
     {
       "date": "2026-12-14",
-      "message": "còn lại sửa các kiểu UV\nhọp 45p đầu giờ nữa",
+      "message": "cÃ²n láº¡i sá»­a cÃ¡c kiá»u UV\nhá»p 45p Äáº§u giá» ná»¯a",
       "submittedAt": "2026-12-14T11:14:04.257Z",
       "tasks": [
         {
@@ -42,6 +42,26 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-14T11:16:01.218Z",
+      "date": "2026-12-14",
+      "tasks": [
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins",
+          "progress": "100%",
+          "timeSpent": "1h"
+        },
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "title": "Cengage: Video 9 ~7mins (3.5)",
+          "progress": "30%",
+          "timeSpent": "6.5h"
+        }
+      ],
+      "message": "Check tốc độ SOUK bản low stimulation 30p"
     }
   ]
 }
