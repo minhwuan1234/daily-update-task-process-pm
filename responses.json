@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-15",
-      "message": "sửa UV brochure ~1h\nsửa cengage 7 ~`30p",
+      "message": "sá»­a UV brochure ~1h\nsá»­a cengage 7 ~`30p",
       "submittedAt": "2026-12-15T11:00:10.656Z",
       "tasks": [
         {
@@ -28,6 +28,20 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-15T16:07:06.546Z",
+      "date": "2026-12-15",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "OKR: Giant Panda",
+          "progress": "70%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
