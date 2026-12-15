@@ -1,81 +1,19 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "responses": [
     {
-      "date": "2026-12-14",
-      "message": "em hÃÂÃÂ¡ÃÂÃÂ»ÃÂÃÂp ÃÂÃÂÃÂÃÂÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ§u tuÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ§n 15 phÃÂÃÂÃÂÃÂºt vÃÂÃÂÃÂÃÂ  lÃÂÃÂÃÂÃÂ m nÃÂÃÂ¡ÃÂÃÂ»ÃÂÃÂt SN 55 trong 0.5h ÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ¡",
-      "submittedAt": "2026-12-14T11:01:34.547Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-15T10:56:51.336Z",
+      "date": "2026-12-15",
       "tasks": [
         {
-          "progress": "70%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "7h",
-          "title": "RnD: AI experiment"
+          "title": "RnD: AI experiment",
+          "progress": "80%",
+          "timeSpent": "8h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-14T11:09:59.568Z",
-      "date": "2026-12-14",
-      "tasks": [
-        {
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "title": "Cengage: Video 7 ~8 mins (4)",
-          "progress": "0%",
-          "timeSpent": "ÃÂ¢ÃÂÃÂ"
-        }
-      ],
-      "message": "OKR (8h)"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "cÃÂ²n lÃ¡ÂºÂ¡i sÃ¡Â»Â­a cÃÂ¡c kiÃ¡Â»Âu UV\nhÃ¡Â»Âp 45p ÃÂÃ¡ÂºÂ§u giÃ¡Â»Â nÃ¡Â»Â¯a",
-      "submittedAt": "2026-12-14T11:14:04.257Z",
-      "tasks": [
-        {
-          "progress": "10%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "3h",
-          "title": "Cengage: Video 8 ~10 mins (5)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "Check tá»c Äá» SOUK báº£n low stimulation 30p",
-      "submittedAt": "2026-12-14T11:16:01.218Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "timeSpent": "1h",
-          "title": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
-        },
-        {
-          "progress": "30%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "timeSpent": "6.5h",
-          "title": "Cengage: Video 9 ~7mins (3.5)"
-        }
-      ],
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
-    },
-    {
-      "date": "2026-12-14",
-      "message": "4h Test KCL giANT PANDA",
-      "submittedAt": "2026-12-14T15:32:20.634Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "4h",
-          "title": "SN community: cutting videos"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": ""
     }
   ]
 }
