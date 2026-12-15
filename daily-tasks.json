@@ -1,12 +1,12 @@
 {
-  "date": "14-Dec",
-  "generatedAt": "2026-12-14T10:45:08.113Z",
+  "date": "15-Dec",
+  "generatedAt": "2026-12-15T10:45:10.118Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "14-Dec",
+          "date": "15-Dec",
           "dueDate": "24/12",
           "task": "Cengage: Video 8 ~10 mins (5)"
         }
@@ -16,14 +16,14 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "14-Dec",
-          "dueDate": "8/1",
-          "task": "SN Priority: 54. Sepsis Red Flags: How to Tell Your Patient Is Getting Worse (Nursing) ~7 mins"
+          "date": "15-Dec",
+          "dueDate": "18/12",
+          "task": "WWF Tonle Sap SB?"
         },
         {
-          "date": "14-Dec",
-          "dueDate": "31/12",
-          "task": "Cengage: Video 9 ~7mins (3.5)"
+          "date": "15-Dec",
+          "dueDate": null,
+          "task": "Art direction course (0.5)"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "14-Dec",
+          "date": "15-Dec",
           "dueDate": null,
           "task": "RnD: AI experiment"
         }
@@ -41,22 +41,7 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "14-Dec",
-          "dueDate": null,
-          "task": "SN community: cutting videos"
-        },
-        {
-          "date": "14-Dec",
-          "dueDate": null,
-          "task": "RnD: AI experiment"
-        }
-      ]
-    },
-    {
-      "member": "Oanh",
-      "tasks": [
-        {
-          "date": "14-Dec",
+          "date": "15-Dec",
           "dueDate": "24/12",
           "task": "Cengage: Video 7 ~8 mins (4)"
         }
@@ -66,23 +51,13 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "14-Dec",
+          "date": "15-Dec",
           "dueDate": null,
-          "task": "SN community: cutting videos"
-        }
-      ]
-    },
-    {
-      "member": "Waiting line..",
-      "tasks": [
-        {
-          "date": "14-Dec",
-          "dueDate": "4/1",
-          "task": "WWF Tonle Sap VO"
+          "task": "OKR: Giant Panda"
         }
       ]
     }
   ],
-  "totalMembers": 7,
-  "totalTasks": 9
+  "totalMembers": 5,
+  "totalTasks": 6
 }
