@@ -3,17 +3,31 @@
   "responses": [
     {
       "date": "2026-12-16",
-      "message": "trao đổi trực tiếp nhé",
+      "message": "trao Äá»i trá»±c tiáº¿p nhÃ©",
       "tasks": [
         {
           "title": "Cengage: Video 7 ~8 mins (4)",
-          "timeSpent": "—",
+          "timeSpent": "â",
           "progress": "0%",
           "taskId": "ou_e273fec35061a42660190f8c70f19882-0"
         }
       ],
       "userId": "ou_e273fec35061a42660190f8c70f19882",
       "submittedAt": "2026-12-16T10:46:26.726Z"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-16T10:54:53.692Z",
+      "date": "2026-12-16",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 8 ~10 mins (5)",
+          "progress": "80%",
+          "timeSpent": "4.5h"
+        }
+      ],
+      "message": "1,5h sửa PANDA\n0,5h sửa cengage chap 4\n1h sửa cengage chap 1\n0,5h sửa UV Brochure D60"
     }
   ]
 }
