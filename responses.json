@@ -16,18 +16,18 @@
       "submittedAt": "2026-12-16T10:46:26.726Z"
     },
     {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-16T10:54:53.692Z",
       "date": "2026-12-16",
+      "message": "1,5h sửa PANDA\n0,5h sửa cengage chap 4\n1h sửa cengage chap 1\n0,5h sửa UV Brochure D60",
+      "submittedAt": "2026-12-16T10:54:53.692Z",
       "tasks": [
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "Cengage: Video 8 ~10 mins (5)",
           "progress": "80%",
-          "timeSpent": "4.5h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "timeSpent": "4.5h",
+          "title": "Cengage: Video 8 ~10 mins (5)"
         }
       ],
-      "message": "1,5h sửa PANDA\n0,5h sửa cengage chap 4\n1h sửa cengage chap 1\n0,5h sửa UV Brochure D60"
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     }
   ]
 }
