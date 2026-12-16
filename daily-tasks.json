@@ -1,12 +1,12 @@
 {
-  "date": "15-Dec",
-  "generatedAt": "2026-12-15T10:45:10.118Z",
+  "date": "16-Dec",
+  "generatedAt": "2026-12-16T10:45:08.740Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "15-Dec",
+          "date": "16-Dec",
           "dueDate": "24/12",
           "task": "Cengage: Video 8 ~10 mins (5)"
         }
@@ -16,14 +16,9 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "15-Dec",
-          "dueDate": "18/12",
-          "task": "WWF Tonle Sap SB?"
-        },
-        {
-          "date": "15-Dec",
-          "dueDate": null,
-          "task": "Art direction course (0.5)"
+          "date": "16-Dec",
+          "dueDate": "22/12",
+          "task": "WWF Tonle Sap SB"
         }
       ]
     },
@@ -31,7 +26,7 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "15-Dec",
+          "date": "16-Dec",
           "dueDate": null,
           "task": "RnD: AI experiment"
         }
@@ -41,9 +36,19 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "15-Dec",
+          "date": "16-Dec",
           "dueDate": "24/12",
           "task": "Cengage: Video 7 ~8 mins (4)"
+        }
+      ]
+    },
+    {
+      "member": "Oanh",
+      "tasks": [
+        {
+          "date": "16-Dec",
+          "dueDate": null,
+          "task": "fix Giant PANDA"
         }
       ]
     },
@@ -51,13 +56,13 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "15-Dec",
+          "date": "16-Dec",
           "dueDate": null,
           "task": "OKR: Giant Panda"
         }
       ]
     }
   ],
-  "totalMembers": 5,
+  "totalMembers": 6,
   "totalTasks": 6
 }
