@@ -44,18 +44,18 @@
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
     },
     {
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-16T11:02:14.463Z",
       "date": "2026-12-16",
+      "message": "- OKR (4h)\n- Sửa Cengage Chapter 04 (1.5h)",
+      "submittedAt": "2026-12-16T11:02:14.463Z",
       "tasks": [
         {
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "title": "fix Giant PANDA",
           "progress": "100%",
-          "timeSpent": "2.5h"
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "timeSpent": "2.5h",
+          "title": "fix Giant PANDA"
         }
       ],
-      "message": "- OKR (4h)\n- Sửa Cengage Chapter 04 (1.5h)"
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     }
   ]
 }
