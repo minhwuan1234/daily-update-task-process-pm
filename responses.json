@@ -1,47 +1,19 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "responses": [
     {
-      "date": "2026-12-15",
-      "message": "",
-      "submittedAt": "2026-12-15T10:56:51.336Z",
+      "date": "2026-12-16",
+      "message": "trao đổi trực tiếp nhé",
       "tasks": [
         {
-          "progress": "80%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "8h",
-          "title": "RnD: AI experiment"
+          "title": "Cengage: Video 7 ~8 mins (4)",
+          "timeSpent": "—",
+          "progress": "0%",
+          "taskId": "ou_e273fec35061a42660190f8c70f19882-0"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-15",
-      "message": "sá»­a UV brochure ~1h\nsá»­a cengage 7 ~`30p",
-      "submittedAt": "2026-12-15T11:00:10.656Z",
-      "tasks": [
-        {
-          "progress": "60%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "6.5h",
-          "title": "Cengage: Video 8 ~10 mins (5)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-15",
-      "message": "",
-      "submittedAt": "2026-12-15T16:07:06.546Z",
-      "tasks": [
-        {
-          "progress": "70%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "8h",
-          "title": "OKR: Giant Panda"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "userId": "ou_e273fec35061a42660190f8c70f19882",
+      "submittedAt": "2026-12-16T10:46:26.726Z"
     }
   ]
 }
