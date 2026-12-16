@@ -3,11 +3,11 @@
   "responses": [
     {
       "date": "2026-12-16",
-      "message": "trao ÃÂÃ¡Â»Âi trÃ¡Â»Â±c tiÃ¡ÂºÂ¿p nhÃÂ©",
+      "message": "trao ÃÂÃÂÃÂ¡ÃÂ»ÃÂi trÃÂ¡ÃÂ»ÃÂ±c tiÃÂ¡ÃÂºÃÂ¿p nhÃÂÃÂ©",
       "tasks": [
         {
           "title": "Cengage: Video 7 ~8 mins (4)",
-          "timeSpent": "Ã¢ÂÂ",
+          "timeSpent": "ÃÂ¢ÃÂÃÂ",
           "progress": "0%",
           "taskId": "ou_e273fec35061a42660190f8c70f19882-0"
         }
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-16",
-      "message": "1,5h sá»­a PANDA\n0,5h sá»­a cengage chap 4\n1h sá»­a cengage chap 1\n0,5h sá»­a UV Brochure D60",
+      "message": "1,5h sÃ¡Â»Â­a PANDA\n0,5h sÃ¡Â»Â­a cengage chap 4\n1h sÃ¡Â»Â­a cengage chap 1\n0,5h sÃ¡Â»Â­a UV Brochure D60",
       "submittedAt": "2026-12-16T10:54:53.692Z",
       "tasks": [
         {
@@ -42,6 +42,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-16T11:02:14.463Z",
+      "date": "2026-12-16",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "fix Giant PANDA",
+          "progress": "100%",
+          "timeSpent": "2.5h"
+        }
+      ],
+      "message": "- OKR (4h)\n- Sửa Cengage Chapter 04 (1.5h)"
     }
   ]
 }
