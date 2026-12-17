@@ -19,11 +19,11 @@
           "timeSpent": "1h"
         }
       ],
-      "message": "~0,5h sÃ¡Â»Â­a UV D60 brochure\n~0,5h sÃ¡Â»Â­a SN 51\n~0,5h sÃ¡Â»Â­a cengage cÃÂ©"
+      "message": "~0,5h sÃÂ¡ÃÂ»ÃÂ­a UV D60 brochure\n~0,5h sÃÂ¡ÃÂ»ÃÂ­a SN 51\n~0,5h sÃÂ¡ÃÂ»ÃÂ­a cengage cÃÂÃÂ©"
     },
     {
       "date": "2026-12-17",
-      "message": "Sá»­a Cengage Chapter 01 + 04 (3.5h)",
+      "message": "SÃ¡Â»Â­a Cengage Chapter 01 + 04 (3.5h)",
       "submittedAt": "2026-12-17T10:53:23.747Z",
       "tasks": [
         {
@@ -37,7 +37,7 @@
     },
     {
       "date": "2026-12-17",
-      "message": "Em sửa SN 52 0.5h và hướng dẫn Quân dùng Artifact Cengage 0.5h ạ",
+      "message": "Em sá»­a SN 52 0.5h vÃ  hÆ°á»ng dáº«n QuÃ¢n dÃ¹ng Artifact Cengage 0.5h áº¡",
       "submittedAt": "2026-12-17T11:20:24.159Z",
       "tasks": [
         {
@@ -48,6 +48,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-17T16:50:03.375Z",
+      "date": "2026-12-17",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "Cengage: Video 11 illus ~6 mins (3)",
+          "progress": "20%",
+          "timeSpent": "4h"
+        }
+      ],
+      "message": "3,5h fix Cengage 3, 5 (Client), 0,5h Cengage 6"
     }
   ]
 }
