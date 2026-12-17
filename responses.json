@@ -19,7 +19,21 @@
           "timeSpent": "1h"
         }
       ],
-      "message": "~0,5h sửa UV D60 brochure\n~0,5h sửa SN 51\n~0,5h sửa cengage cũ"
+      "message": "~0,5h sá»­a UV D60 brochure\n~0,5h sá»­a SN 51\n~0,5h sá»­a cengage cÅ©"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-17T10:53:23.747Z",
+      "date": "2026-12-17",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (1.5)",
+          "progress": "30%",
+          "timeSpent": "4.5h"
+        }
+      ],
+      "message": "Sửa Cengage Chapter 01 + 04 (3.5h)"
     }
   ]
 }
