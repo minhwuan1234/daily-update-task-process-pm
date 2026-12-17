@@ -1,75 +1,25 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "responses": [
     {
-      "date": "2026-12-16",
-      "message": "trao ÃÂÃÂÃÂÃÂÃÂÃÂ¡ÃÂÃÂ»ÃÂÃÂi trÃÂÃÂ¡ÃÂÃÂ»ÃÂÃÂ±c tiÃÂÃÂ¡ÃÂÃÂºÃÂÃÂ¿p nhÃÂÃÂÃÂÃÂ©",
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-17T10:49:32.893Z",
+      "date": "2026-12-17",
       "tasks": [
         {
-          "title": "Cengage: Video 7 ~8 mins (4)",
-          "timeSpent": "ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ",
-          "progress": "0%",
-          "taskId": "ou_e273fec35061a42660190f8c70f19882-0"
-        }
-      ],
-      "userId": "ou_e273fec35061a42660190f8c70f19882",
-      "submittedAt": "2026-12-16T10:46:26.726Z"
-    },
-    {
-      "date": "2026-12-16",
-      "message": "1,5h sÃÂ¡ÃÂ»ÃÂ­a PANDA\n0,5h sÃÂ¡ÃÂ»ÃÂ­a cengage chap 4\n1h sÃÂ¡ÃÂ»ÃÂ­a cengage chap 1\n0,5h sÃÂ¡ÃÂ»ÃÂ­a UV Brochure D60",
-      "submittedAt": "2026-12-16T10:54:53.692Z",
-      "tasks": [
-        {
-          "progress": "80%",
           "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4.5h",
-          "title": "Cengage: Video 8 ~10 mins (5)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-16",
-      "message": "",
-      "submittedAt": "2026-12-16T11:01:18.454Z",
-      "tasks": [
+          "title": "SN community: Thumbnails",
+          "progress": "50%",
+          "timeSpent": "5.5h"
+        },
         {
-          "progress": "80%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "8h",
-          "title": "RnD: AI experiment"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-16",
-      "message": "- OKR (4h)\n- Sá»­a Cengage Chapter 04 (1.5h)",
-      "submittedAt": "2026-12-16T11:02:14.463Z",
-      "tasks": [
-        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
+          "title": "Cengage: Video 8 ~10 mins (5)",
           "progress": "100%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "2.5h",
-          "title": "fix Giant PANDA"
+          "timeSpent": "1h"
         }
       ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
-      "submittedAt": "2026-12-16T16:18:41.033Z",
-      "date": "2026-12-16",
-      "tasks": [
-        {
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "title": "OKR: Giant Panda",
-          "progress": "100%",
-          "timeSpent": "8h"
-        }
-      ],
-      "message": ""
+      "message": "~0,5h sửa UV D60 brochure\n~0,5h sửa SN 51\n~0,5h sửa cengage cũ"
     }
   ]
 }
