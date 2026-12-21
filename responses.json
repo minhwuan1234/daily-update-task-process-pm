@@ -1,67 +1,25 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-21",
   "responses": [
     {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-17T10:49:32.893Z",
-      "date": "2026-12-17",
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-21T10:46:57.927Z",
+      "date": "2026-12-21",
       "tasks": [
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "SN community: Thumbnails",
-          "progress": "50%",
-          "timeSpent": "5.5h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "WWF SB tiếp",
+          "progress": "90%",
+          "timeSpent": "7h"
         },
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "title": "Cengage: Video 8 ~10 mins (5)",
-          "progress": "100%",
-          "timeSpent": "1h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "title": "Visual complexity page: illustrations",
+          "progress": "0%",
+          "timeSpent": "—"
         }
       ],
-      "message": "~0,5h sÃÂ¡ÃÂ»ÃÂ­a UV D60 brochure\n~0,5h sÃÂ¡ÃÂ»ÃÂ­a SN 51\n~0,5h sÃÂ¡ÃÂ»ÃÂ­a cengage cÃÂÃÂ©"
-    },
-    {
-      "date": "2026-12-17",
-      "message": "SÃ¡Â»Â­a Cengage Chapter 01 + 04 (3.5h)",
-      "submittedAt": "2026-12-17T10:53:23.747Z",
-      "tasks": [
-        {
-          "progress": "30%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "4.5h",
-          "title": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (1.5)"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-17",
-      "message": "Em sá»­a SN 52 0.5h vÃ  hÆ°á»ng dáº«n QuÃ¢n dÃ¹ng Artifact Cengage 0.5h áº¡",
-      "submittedAt": "2026-12-17T11:20:24.159Z",
-      "tasks": [
-        {
-          "progress": "40%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "7h",
-          "title": "SN Priority: 86. Nursing Care Plan Mistakes Students Make ~7 mins"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-17",
-      "message": "3,5h fix Cengage 3, 5 (Client), 0,5h Cengage 6",
-      "submittedAt": "2026-12-17T16:50:03.375Z",
-      "tasks": [
-        {
-          "progress": "20%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "4h",
-          "title": "Cengage: Video 11 illus ~6 mins (3)"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": "Sáng gói file stuhu và tổng hợp ref animation để gửi team anim: 1h"
     }
   ]
 }
