@@ -1,19 +1,19 @@
 {
-  "date": "17-Dec",
-  "generatedAt": "2026-12-17T10:45:11.437Z",
+  "date": "21-Dec",
+  "generatedAt": "2026-12-21T10:45:10.682Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "17-Dec",
+          "date": "21-Dec",
           "dueDate": null,
-          "task": "SN community: Thumbnails"
+          "task": "SN community: Thumbnails tiếp"
         },
         {
-          "date": "17-Dec",
-          "dueDate": "24/12",
-          "task": "Cengage: Video 8 ~10 mins (5)"
+          "date": "21-Dec",
+          "dueDate": "28/12",
+          "task": "UV Smart: post 2 - phase 2 (8 opts)"
         }
       ]
     },
@@ -21,9 +21,14 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "17-Dec",
-          "dueDate": "22/12",
-          "task": "WWF Tonle Sap SB"
+          "date": "21-Dec",
+          "dueDate": null,
+          "task": "WWF SB tiếp"
+        },
+        {
+          "date": "21-Dec",
+          "dueDate": null,
+          "task": "Visual complexity page: illustrations"
         }
       ]
     },
@@ -31,19 +36,9 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "17-Dec",
-          "dueDate": "22/1",
-          "task": "SN Priority: 86. Nursing Care Plan Mistakes Students Make ~7 mins"
-        }
-      ]
-    },
-    {
-      "member": "Duy Anh",
-      "tasks": [
-        {
-          "date": "17-Dec",
-          "dueDate": "24/12",
-          "task": "Cengage: Video 7 ~8 mins (4)"
+          "date": "21-Dec",
+          "dueDate": null,
+          "task": "RnD: AI experiment"
         }
       ]
     },
@@ -51,9 +46,9 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "17-Dec",
-          "dueDate": "18/12",
-          "task": "SN Priority: 51. Early Signs of Sepsis: What Nurses Must Recognize ~6 mins (1.5)"
+          "date": "21-Dec",
+          "dueDate": null,
+          "task": "Studiohumanity: animation ~2 in 3 mins (6)"
         }
       ]
     },
@@ -61,13 +56,13 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "17-Dec",
+          "date": "21-Dec",
           "dueDate": "14/1",
-          "task": "Cengage: Video 11 illus ~6 mins (3)"
+          "task": "Cengage: Video 11 illus tiếp"
         }
       ]
     }
   ],
-  "totalMembers": 6,
+  "totalMembers": 5,
   "totalTasks": 7
 }
