@@ -8,7 +8,7 @@
       "tasks": [
         {
           "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "WWF SB tiếp",
+          "title": "WWF SB tiáº¿p",
           "progress": "90%",
           "timeSpent": "7h"
         },
@@ -16,10 +16,24 @@
           "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
           "title": "Visual complexity page: illustrations",
           "progress": "0%",
-          "timeSpent": "—"
+          "timeSpent": "â"
         }
       ],
-      "message": "Sáng gói file stuhu và tổng hợp ref animation để gửi team anim: 1h"
+      "message": "SÃ¡ng gÃ³i file stuhu vÃ  tá»ng há»£p ref animation Äá» gá»­i team anim: 1h"
+    },
+    {
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-21T10:47:04.377Z",
+      "date": "2026-12-21",
+      "tasks": [
+        {
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "title": "RnD: AI experiment",
+          "progress": "80%",
+          "timeSpent": "7h"
+        }
+      ],
+      "message": "Em trao đổi vs chị vs Quân Đào vs anh DAnh về định hướng hết 45 phút ạ"
     }
   ]
 }
