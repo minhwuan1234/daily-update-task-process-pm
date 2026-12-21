@@ -8,7 +8,7 @@
       "tasks": [
         {
           "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "WWF SB tiáº¿p",
+          "title": "WWF SB tiÃ¡ÂºÂ¿p",
           "progress": "90%",
           "timeSpent": "7h"
         },
@@ -16,14 +16,14 @@
           "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
           "title": "Visual complexity page: illustrations",
           "progress": "0%",
-          "timeSpent": "â"
+          "timeSpent": "Ã¢ÂÂ"
         }
       ],
-      "message": "SÃ¡ng gÃ³i file stuhu vÃ  tá»ng há»£p ref animation Äá» gá»­i team anim: 1h"
+      "message": "SÃÂ¡ng gÃÂ³i file stuhu vÃÂ  tÃ¡Â»Âng hÃ¡Â»Â£p ref animation ÃÂÃ¡Â»Â gÃ¡Â»Â­i team anim: 1h"
     },
     {
       "date": "2026-12-21",
-      "message": "Em trao đổi vs chị vs Quân Đào vs anh DAnh về định hướng hết 45 phút ạ",
+      "message": "Em trao Äá»i vs chá» vs QuÃ¢n ÄÃ o vs anh DAnh vá» Äá»nh hÆ°á»ng háº¿t 45 phÃºt áº¡",
       "submittedAt": "2026-12-21T10:47:04.377Z",
       "tasks": [
         {
@@ -34,6 +34,26 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-21T10:51:37.860Z",
+      "date": "2026-12-21",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "SN community: Thumbnails tiếp",
+          "progress": "100%",
+          "timeSpent": "3.5h"
+        },
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
+          "title": "UV Smart: post 2 - phase 2 (8 opts)",
+          "progress": "100%",
+          "timeSpent": "3h"
+        }
+      ],
+      "message": "0,5h họp\n1h sửa D45 D60 FAQ"
     }
   ]
 }
