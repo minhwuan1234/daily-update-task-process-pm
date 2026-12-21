@@ -22,18 +22,18 @@
       "message": "SÃ¡ng gÃ³i file stuhu vÃ  tá»ng há»£p ref animation Äá» gá»­i team anim: 1h"
     },
     {
-      "userId": "ou_e0897ef23f084625d708cd50c16468db",
-      "submittedAt": "2026-12-21T10:47:04.377Z",
       "date": "2026-12-21",
+      "message": "Em trao đổi vs chị vs Quân Đào vs anh DAnh về định hướng hết 45 phút ạ",
+      "submittedAt": "2026-12-21T10:47:04.377Z",
       "tasks": [
         {
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "title": "RnD: AI experiment",
           "progress": "80%",
-          "timeSpent": "7h"
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "timeSpent": "7h",
+          "title": "RnD: AI experiment"
         }
       ],
-      "message": "Em trao đổi vs chị vs Quân Đào vs anh DAnh về định hướng hết 45 phút ạ"
+      "userId": "ou_e0897ef23f084625d708cd50c16468db"
     }
   ]
 }
