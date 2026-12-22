@@ -14,6 +14,20 @@
         }
       ],
       "userId": "ou_e0897ef23f084625d708cd50c16468db"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-22T11:00:25.559Z",
+      "date": "2026-12-22",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "Studiohumanity: animation ~2 in 3 mins (6)",
+          "progress": "40%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
