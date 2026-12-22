@@ -38,10 +38,24 @@
           "progress": "100%",
           "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
           "timeSpent": "8h",
-          "title": "Cengage: Video 11 illus tiếp"
+          "title": "Cengage: Video 11 illus tiáº¿p"
         }
       ],
       "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-22T14:11:52.734Z",
+      "date": "2026-12-22",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 10 ~5.5 mins (2.75)",
+          "progress": "20%",
+          "timeSpent": "6.5h"
+        }
+      ],
+      "message": "1h họp illus"
     }
   ]
 }
