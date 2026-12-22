@@ -1,59 +1,19 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "responses": [
     {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-21T10:46:57.927Z",
-      "date": "2026-12-21",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-22T10:50:59.297Z",
+      "date": "2026-12-22",
       "tasks": [
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "WWF SB tiÃ¡ÂºÂ¿p",
-          "progress": "90%",
-          "timeSpent": "7h"
-        },
-        {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "title": "Visual complexity page: illustrations",
-          "progress": "0%",
-          "timeSpent": "Ã¢ÂÂ"
-        }
-      ],
-      "message": "SÃÂ¡ng gÃÂ³i file stuhu vÃÂ  tÃ¡Â»Âng hÃ¡Â»Â£p ref animation ÃÂÃ¡Â»Â gÃ¡Â»Â­i team anim: 1h"
-    },
-    {
-      "date": "2026-12-21",
-      "message": "Em trao Äá»i vs chá» vs QuÃ¢n ÄÃ o vs anh DAnh vá» Äá»nh hÆ°á»ng háº¿t 45 phÃºt áº¡",
-      "submittedAt": "2026-12-21T10:47:04.377Z",
-      "tasks": [
-        {
-          "progress": "80%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "7h",
-          "title": "RnD: AI experiment"
+          "title": "RnD: AI experiment",
+          "progress": "80%",
+          "timeSpent": "8h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-21",
-      "message": "0,5h họp\n1h sửa D45 D60 FAQ",
-      "submittedAt": "2026-12-21T10:51:37.860Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "3.5h",
-          "title": "SN community: Thumbnails tiếp"
-        },
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "timeSpent": "3h",
-          "title": "UV Smart: post 2 - phase 2 (8 opts)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+      "message": ""
     }
   ]
 }
