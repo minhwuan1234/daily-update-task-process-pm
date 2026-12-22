@@ -1,19 +1,14 @@
 {
-  "date": "21-Dec",
-  "generatedAt": "2026-12-21T10:45:10.682Z",
+  "date": "22-Dec",
+  "generatedAt": "2026-12-22T10:45:14.630Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "21-Dec",
-          "dueDate": null,
-          "task": "SN community: Thumbnails tiếp"
-        },
-        {
-          "date": "21-Dec",
-          "dueDate": "28/12",
-          "task": "UV Smart: post 2 - phase 2 (8 opts)"
+          "date": "22-Dec",
+          "dueDate": "7/1",
+          "task": "Cengage: Video 10 ~5.5 mins (2.75)"
         }
       ]
     },
@@ -21,14 +16,9 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "21-Dec",
+          "date": "22-Dec",
           "dueDate": null,
           "task": "WWF SB tiếp"
-        },
-        {
-          "date": "21-Dec",
-          "dueDate": null,
-          "task": "Visual complexity page: illustrations"
         }
       ]
     },
@@ -36,9 +26,19 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "21-Dec",
+          "date": "22-Dec",
           "dueDate": null,
           "task": "RnD: AI experiment"
+        }
+      ]
+    },
+    {
+      "member": "Duy Anh",
+      "tasks": [
+        {
+          "date": "22-Dec",
+          "dueDate": "4/1",
+          "task": "CSL IHF: M8 ~3 min"
         }
       ]
     },
@@ -46,8 +46,8 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "21-Dec",
-          "dueDate": null,
+          "date": "22-Dec",
+          "dueDate": "7/1",
           "task": "Studiohumanity: animation ~2 in 3 mins (6)"
         }
       ]
@@ -56,13 +56,13 @@
       "member": "Quân",
       "tasks": [
         {
-          "date": "21-Dec",
+          "date": "22-Dec",
           "dueDate": "14/1",
           "task": "Cengage: Video 11 illus tiếp"
         }
       ]
     }
   ],
-  "totalMembers": 5,
-  "totalTasks": 7
+  "totalMembers": 6,
+  "totalTasks": 6
 }
