@@ -45,7 +45,7 @@
     },
     {
       "date": "2026-12-23",
-      "message": "hnay chưa làm được gì cạ\ncả ngày dành trọn tình yêu cho BD nutrient series + 1h sửa cengage 8",
+      "message": "hnay chÆ°a lÃ m ÄÆ°á»£c gÃ¬ cáº¡\ncáº£ ngÃ y dÃ nh trá»n tÃ¬nh yÃªu cho BD nutrient series + 1h sá»­a cengage 8",
       "submittedAt": "2026-12-23T11:30:50.973Z",
       "tasks": [
         {
@@ -56,6 +56,26 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-23T11:31:16.321Z",
+      "date": "2026-12-23",
+      "tasks": [
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "Careum Guide",
+          "progress": "100%",
+          "timeSpent": "3h"
+        },
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "title": "Visual complexity page: illustrations (0.25)",
+          "progress": "100%",
+          "timeSpent": "5h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
