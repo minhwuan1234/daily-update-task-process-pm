@@ -58,24 +58,24 @@
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     },
     {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-23T11:31:16.321Z",
       "date": "2026-12-23",
+      "message": "",
+      "submittedAt": "2026-12-23T11:31:16.321Z",
       "tasks": [
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "Careum Guide",
           "progress": "100%",
-          "timeSpent": "3h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "timeSpent": "3h",
+          "title": "Careum Guide"
         },
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "title": "Visual complexity page: illustrations (0.25)",
           "progress": "100%",
-          "timeSpent": "5h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "timeSpent": "5h",
+          "title": "Visual complexity page: illustrations (0.25)"
         }
       ],
-      "message": ""
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
     }
   ]
 }
