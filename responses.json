@@ -45,7 +45,7 @@
     },
     {
       "date": "2026-12-23",
-      "message": "hnay chÆ°a lÃ m ÄÆ°á»£c gÃ¬ cáº¡\ncáº£ ngÃ y dÃ nh trá»n tÃ¬nh yÃªu cho BD nutrient series + 1h sá»­a cengage 8",
+      "message": "hnay chÃÂ°a lÃÂ m ÃÂÃÂ°Ã¡Â»Â£c gÃÂ¬ cÃ¡ÂºÂ¡\ncÃ¡ÂºÂ£ ngÃÂ y dÃÂ nh trÃ¡Â»Ân tÃÂ¬nh yÃÂªu cho BD nutrient series + 1h sÃ¡Â»Â­a cengage 8",
       "submittedAt": "2026-12-23T11:30:50.973Z",
       "tasks": [
         {
@@ -76,6 +76,20 @@
         }
       ],
       "userId": "ou_8bc85db08b634120548400c90c38d7c1"
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-23T16:43:35.480Z",
+      "date": "2026-12-23",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "Studiohumanity: animation ~1 in 3 mins (3)",
+          "progress": "30%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
