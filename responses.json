@@ -1,61 +1,19 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "responses": [
     {
-      "date": "2026-12-22",
-      "message": "",
-      "submittedAt": "2026-12-22T10:50:59.297Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-23T10:46:22.045Z",
+      "date": "2026-12-23",
       "tasks": [
         {
-          "progress": "80%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "8h",
-          "title": "RnD: AI experiment"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "",
-      "submittedAt": "2026-12-22T11:00:25.559Z",
-      "tasks": [
-        {
+          "title": "RnD: Trial project",
           "progress": "40%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "8h",
-          "title": "Studiohumanity: animation ~2 in 3 mins (6)"
+          "timeSpent": "8h"
         }
       ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-22",
-      "message": "",
-      "submittedAt": "2026-12-22T11:04:54.160Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 11 illus tiáº¿p"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
-    },
-    {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-22T14:11:52.734Z",
-      "date": "2026-12-22",
-      "tasks": [
-        {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "Cengage: Video 10 ~5.5 mins (2.75)",
-          "progress": "20%",
-          "timeSpent": "6.5h"
-        }
-      ],
-      "message": "1h họp illus"
+      "message": ""
     }
   ]
 }
