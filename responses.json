@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-24",
-      "message": "hÃÂ´m qua lÃÂ m BD styleframe 1 option rÃÂ¹i, nay 1h bÃÂ n bÃ¡ÂºÂ¡c thÃ¡ÂºÂ£o luÃ¡ÂºÂ­n vs HÃÂ  option 2",
+      "message": "hÃÂÃÂ´m qua lÃÂÃÂ m BD styleframe 1 option rÃÂÃÂ¹i, nay 1h bÃÂÃÂ n bÃÂ¡ÃÂºÃÂ¡c thÃÂ¡ÃÂºÃÂ£o luÃÂ¡ÃÂºÃÂ­n vs HÃÂÃÂ  option 2",
       "submittedAt": "2026-12-24T11:07:10.278Z",
       "tasks": [
         {
@@ -59,6 +59,20 @@
           "title": "Cengage: Video 9 ~4.5mins (1.5)",
           "progress": "70%",
           "timeSpent": "8h"
+        }
+      ],
+      "message": ""
+    },
+    {
+      "userId": "ou_029556a9a2b266d13eead0db7af96c5b",
+      "submittedAt": "2026-12-24T16:19:11.217Z",
+      "date": "2026-12-24",
+      "tasks": [
+        {
+          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
+          "title": "RnD: Trial project",
+          "progress": "50%",
+          "timeSpent": "—"
         }
       ],
       "message": ""
