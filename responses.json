@@ -1,95 +1,19 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "responses": [
     {
-      "date": "2026-12-23",
-      "message": "",
-      "submittedAt": "2026-12-23T10:46:22.045Z",
-      "tasks": [
-        {
-          "progress": "40%",
-          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "8h",
-          "title": "RnD: Trial project"
-        }
-      ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "date": "2026-12-23",
-      "message": "",
-      "submittedAt": "2026-12-23T10:46:40.544Z",
-      "tasks": [
-        {
-          "progress": "50%",
-          "taskId": "ou_e273fec35061a42660190f8c70f19882-0",
-          "timeSpent": "8h",
-          "title": "RnD: Trial project"
-        }
-      ],
-      "userId": "ou_e273fec35061a42660190f8c70f19882"
-    },
-    {
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
-      "submittedAt": "2026-12-23T11:06:08.324Z",
-      "date": "2026-12-23",
+      "submittedAt": "2026-12-24T11:06:31.521Z",
+      "date": "2026-12-24",
       "tasks": [
         {
           "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
           "title": "Studiohumanity: animation ~2 in 3 mins (6)",
-          "progress": "60%",
+          "progress": "80%",
           "timeSpent": "8h"
         }
       ],
       "message": ""
-    },
-    {
-      "date": "2026-12-23",
-      "message": "hnay chÃÂ°a lÃÂ m ÃÂÃÂ°Ã¡Â»Â£c gÃÂ¬ cÃ¡ÂºÂ¡\ncÃ¡ÂºÂ£ ngÃÂ y dÃÂ nh trÃ¡Â»Ân tÃÂ¬nh yÃÂªu cho BD nutrient series + 1h sÃ¡Â»Â­a cengage 8",
-      "submittedAt": "2026-12-23T11:30:50.973Z",
-      "tasks": [
-        {
-          "progress": "0%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "0.5h",
-          "title": "Cengage: Video 10 ~5.5 mins (2.75)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-23",
-      "message": "",
-      "submittedAt": "2026-12-23T11:31:16.321Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "timeSpent": "3h",
-          "title": "Careum Guide"
-        },
-        {
-          "progress": "100%",
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "timeSpent": "5h",
-          "title": "Visual complexity page: illustrations (0.25)"
-        }
-      ],
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
-    },
-    {
-      "date": "2026-12-23",
-      "message": "",
-      "submittedAt": "2026-12-23T16:43:35.480Z",
-      "tasks": [
-        {
-          "progress": "30%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "8h",
-          "title": "Studiohumanity: animation ~1 in 3 mins (3)"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
     }
   ]
 }
