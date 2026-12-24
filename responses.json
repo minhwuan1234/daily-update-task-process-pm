@@ -16,24 +16,24 @@
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
     },
     {
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
-      "submittedAt": "2026-12-24T11:07:10.278Z",
       "date": "2026-12-24",
+      "message": "hôm qua làm BD styleframe 1 option rùi, nay 1h bàn bạc thảo luận vs Hà option 2",
+      "submittedAt": "2026-12-24T11:07:10.278Z",
       "tasks": [
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "title": "Cengage: Video 10 ~5.5 mins (2.75)",
           "progress": "100%",
-          "timeSpent": "7h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "timeSpent": "7h",
+          "title": "Cengage: Video 10 ~5.5 mins (2.75)"
         },
         {
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "title": "BD series: styleframe",
           "progress": "50%",
-          "timeSpent": "1h"
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
+          "timeSpent": "1h",
+          "title": "BD series: styleframe"
         }
       ],
-      "message": "hôm qua làm BD styleframe 1 option rùi, nay 1h bàn bạc thảo luận vs Hà option 2"
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
     }
   ]
 }
