@@ -1,19 +1,19 @@
 {
-  "date": "24-Dec",
-  "generatedAt": "2026-12-24T10:45:08.785Z",
+  "date": "25-Dec",
+  "generatedAt": "2026-12-25T10:45:09.917Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "24-Dec",
-          "dueDate": "7/1",
-          "task": "Cengage: Video 10 ~5.5 mins (2.75)"
-        },
-        {
-          "date": "24-Dec",
+          "date": "25-Dec",
           "dueDate": null,
           "task": "BD series: styleframe"
+        },
+        {
+          "date": "25-Dec",
+          "dueDate": "4/1",
+          "task": "UV Smart: post 3 - phase 2 (8 opts)"
         }
       ]
     },
@@ -21,9 +21,14 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "24-Dec",
+          "date": "25-Dec",
           "dueDate": "31/12",
           "task": "Cengage: Video 9 ~4.5mins (1.5)"
+        },
+        {
+          "date": "25-Dec",
+          "dueDate": "31/12",
+          "task": "WWF SB fix"
         }
       ]
     },
@@ -31,7 +36,17 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "24-Dec",
+          "date": "25-Dec",
+          "dueDate": null,
+          "task": "RnD: Trial project"
+        }
+      ]
+    },
+    {
+      "member": "Duy Anh",
+      "tasks": [
+        {
+          "date": "25-Dec",
           "dueDate": null,
           "task": "RnD: Trial project"
         }
@@ -41,23 +56,23 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "24-Dec",
+          "date": "25-Dec",
           "dueDate": "7/1",
           "task": "Studiohumanity: animation ~2 in 3 mins (6)"
         }
       ]
     },
     {
-      "member": "Quân",
+      "member": "Quân Đào",
       "tasks": [
         {
-          "date": "24-Dec",
+          "date": "25-Dec",
           "dueDate": null,
           "task": "RnD: Trial project"
         }
       ]
     }
   ],
-  "totalMembers": 5,
-  "totalTasks": 6
+  "totalMembers": 6,
+  "totalTasks": 8
 }
