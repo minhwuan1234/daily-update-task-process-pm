@@ -1,19 +1,14 @@
 {
-  "date": "25-Dec",
-  "generatedAt": "2026-12-25T10:45:09.917Z",
+  "date": "28-Dec",
+  "generatedAt": "2026-12-28T10:45:09.451Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "25-Dec",
-          "dueDate": null,
-          "task": "BD series: styleframe"
-        },
-        {
-          "date": "25-Dec",
-          "dueDate": "4/1",
-          "task": "UV Smart: post 3 - phase 2 (8 opts)"
+          "date": "28-Dec",
+          "dueDate": "14/1",
+          "task": "Cengage: Video 12 ~5.2 mins (2.5)"
         }
       ]
     },
@@ -21,12 +16,12 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "25-Dec",
-          "dueDate": "31/12",
-          "task": "Cengage: Video 9 ~4.5mins (1.5)"
+          "date": "28-Dec",
+          "dueDate": "4/1",
+          "task": "SOUK: Concept art (2)"
         },
         {
-          "date": "25-Dec",
+          "date": "28-Dec",
           "dueDate": "31/12",
           "task": "WWF SB fix"
         }
@@ -36,9 +31,9 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "25-Dec",
-          "dueDate": null,
-          "task": "RnD: Trial project"
+          "date": "28-Dec",
+          "dueDate": "22/1",
+          "task": "SN Priority: 87. Nursing Care Plan for Heart Failure (CHF)~ 9 mins"
         }
       ]
     },
@@ -46,9 +41,9 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "25-Dec",
-          "dueDate": null,
-          "task": "RnD: Trial project"
+          "date": "28-Dec",
+          "dueDate": "4/1",
+          "task": "CSL IHF: M8 tiếp"
         }
       ]
     },
@@ -56,9 +51,9 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "25-Dec",
+          "date": "28-Dec",
           "dueDate": "7/1",
-          "task": "Studiohumanity: animation ~2 in 3 mins (6)"
+          "task": "Studiohumanity: animation ~2 in 3 mins tiếp"
         }
       ]
     },
@@ -66,13 +61,13 @@
       "member": "Quân Đào",
       "tasks": [
         {
-          "date": "25-Dec",
-          "dueDate": null,
-          "task": "RnD: Trial project"
+          "date": "28-Dec",
+          "dueDate": "7/1",
+          "task": "Studiohumanity: animation ~1 in 3 mins tiếp (2)"
         }
       ]
     }
   ],
   "totalMembers": 6,
-  "totalTasks": 8
+  "totalTasks": 7
 }
