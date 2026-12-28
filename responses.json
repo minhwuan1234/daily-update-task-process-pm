@@ -1,81 +1,19 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "responses": [
     {
-      "date": "2026-12-24",
-      "message": "",
-      "submittedAt": "2026-12-24T11:06:31.521Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-28T11:06:08.666Z",
+      "date": "2026-12-28",
       "tasks": [
         {
-          "progress": "80%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "8h",
-          "title": "Studiohumanity: animation ~2 in 3 mins (6)"
-        }
-      ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-24",
-      "message": "hÃÂÃÂ´m qua lÃÂÃÂ m BD styleframe 1 option rÃÂÃÂ¹i, nay 1h bÃÂÃÂ n bÃÂ¡ÃÂºÃÂ¡c thÃÂ¡ÃÂºÃÂ£o luÃÂ¡ÃÂºÃÂ­n vs HÃÂÃÂ  option 2",
-      "submittedAt": "2026-12-24T11:07:10.278Z",
-      "tasks": [
-        {
-          "progress": "100%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "7h",
-          "title": "Cengage: Video 10 ~5.5 mins (2.75)"
-        },
-        {
-          "progress": "50%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-1",
-          "timeSpent": "1h",
-          "title": "BD series: styleframe"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
-    },
-    {
-      "date": "2026-12-24",
-      "message": "",
-      "submittedAt": "2026-12-24T11:10:42.990Z",
-      "tasks": [
-        {
-          "progress": "80%",
           "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
-          "timeSpent": "8h",
-          "title": "RnD: Trial project"
+          "title": "SN Priority: 87. Nursing Care Plan for Heart Failure (CHF)~ 9 mins",
+          "progress": "30%",
+          "timeSpent": "7.5h"
         }
       ],
-      "userId": "ou_e0897ef23f084625d708cd50c16468db"
-    },
-    {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-24T11:16:23.965Z",
-      "date": "2026-12-24",
-      "tasks": [
-        {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "Cengage: Video 9 ~4.5mins (1.5)",
-          "progress": "70%",
-          "timeSpent": "8h"
-        }
-      ],
-      "message": ""
-    },
-    {
-      "date": "2026-12-24",
-      "message": "",
-      "submittedAt": "2026-12-24T16:19:11.217Z",
-      "tasks": [
-        {
-          "progress": "50%",
-          "taskId": "ou_029556a9a2b266d13eead0db7af96c5b-0",
-          "timeSpent": "—",
-          "title": "RnD: Trial project"
-        }
-      ],
-      "userId": "ou_029556a9a2b266d13eead0db7af96c5b"
+      "message": "em họp đầu tuần 15 phút ạ"
     }
   ]
 }
