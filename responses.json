@@ -30,24 +30,24 @@
       "message": "~1,5h UV phase 2 post 3"
     },
     {
-      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
-      "submittedAt": "2026-12-28T11:20:43.045Z",
       "date": "2026-12-28",
+      "message": "",
+      "submittedAt": "2026-12-28T11:20:43.045Z",
       "tasks": [
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
-          "title": "SOUK: Concept art (2)",
           "progress": "30%",
-          "timeSpent": "4h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "timeSpent": "4h",
+          "title": "SOUK: Concept art (2)"
         },
         {
-          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
-          "title": "WWF SB fix",
           "progress": "40%",
-          "timeSpent": "3.5h"
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "timeSpent": "3.5h",
+          "title": "WWF SB fix"
         }
       ],
-      "message": ""
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1"
     }
   ]
 }
