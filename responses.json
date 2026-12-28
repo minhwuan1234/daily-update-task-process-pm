@@ -13,7 +13,7 @@
           "timeSpent": "7.5h"
         }
       ],
-      "message": "em há»p Äáº§u tuáº§n 15 phÃºt áº¡"
+      "message": "em hÃ¡Â»Âp ÃÂÃ¡ÂºÂ§u tuÃ¡ÂºÂ§n 15 phÃÂºt Ã¡ÂºÂ¡"
     },
     {
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
@@ -28,6 +28,26 @@
         }
       ],
       "message": "~1,5h UV phase 2 post 3"
+    },
+    {
+      "userId": "ou_8bc85db08b634120548400c90c38d7c1",
+      "submittedAt": "2026-12-28T11:20:43.045Z",
+      "date": "2026-12-28",
+      "tasks": [
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-0",
+          "title": "SOUK: Concept art (2)",
+          "progress": "30%",
+          "timeSpent": "4h"
+        },
+        {
+          "taskId": "ou_8bc85db08b634120548400c90c38d7c1-1",
+          "title": "WWF SB fix",
+          "progress": "40%",
+          "timeSpent": "3.5h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
