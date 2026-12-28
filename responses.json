@@ -13,7 +13,21 @@
           "timeSpent": "7.5h"
         }
       ],
-      "message": "em họp đầu tuần 15 phút ạ"
+      "message": "em há»p Äáº§u tuáº§n 15 phÃºt áº¡"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-28T11:06:49.805Z",
+      "date": "2026-12-28",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 12 ~5.2 mins (2.5)",
+          "progress": "20%",
+          "timeSpent": "6h"
+        }
+      ],
+      "message": "~1,5h UV phase 2 post 3"
     }
   ]
 }
