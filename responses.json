@@ -14,6 +14,20 @@
         }
       ],
       "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
+    },
+    {
+      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d",
+      "submittedAt": "2026-12-29T11:18:43.614Z",
+      "date": "2026-12-29",
+      "tasks": [
+        {
+          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
+          "title": "Cengage: Video 12 ~5.2 mins (2.5)",
+          "progress": "50%",
+          "timeSpent": "4.5h"
+        }
+      ],
+      "message": "off 0,25\ncòn lại làm guide cengage"
     }
   ]
 }
