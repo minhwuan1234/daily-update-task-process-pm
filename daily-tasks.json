@@ -1,12 +1,12 @@
 {
-  "date": "28-Dec",
-  "generatedAt": "2026-12-28T10:45:09.451Z",
+  "date": "29-Dec",
+  "generatedAt": "2026-12-29T10:45:11.226Z",
   "members": [
     {
       "member": "Thư",
       "tasks": [
         {
-          "date": "28-Dec",
+          "date": "29-Dec",
           "dueDate": "14/1",
           "task": "Cengage: Video 12 ~5.2 mins (2.5)"
         }
@@ -16,12 +16,12 @@
       "member": "Thảo Vi",
       "tasks": [
         {
-          "date": "28-Dec",
+          "date": "29-Dec",
           "dueDate": "4/1",
           "task": "SOUK: Concept art (2)"
         },
         {
-          "date": "28-Dec",
+          "date": "29-Dec",
           "dueDate": "31/12",
           "task": "WWF SB fix"
         }
@@ -31,7 +31,7 @@
       "member": "Thế Anh",
       "tasks": [
         {
-          "date": "28-Dec",
+          "date": "29-Dec",
           "dueDate": "22/1",
           "task": "SN Priority: 87. Nursing Care Plan for Heart Failure (CHF)~ 9 mins"
         }
@@ -41,7 +41,7 @@
       "member": "Duy Anh",
       "tasks": [
         {
-          "date": "28-Dec",
+          "date": "29-Dec",
           "dueDate": "4/1",
           "task": "CSL IHF: M8 tiếp"
         }
@@ -51,9 +51,9 @@
       "member": "Oanh",
       "tasks": [
         {
-          "date": "28-Dec",
-          "dueDate": "7/1",
-          "task": "Studiohumanity: animation ~2 in 3 mins tiếp"
+          "date": "29-Dec",
+          "dueDate": "14/1",
+          "task": "Cengage: Video 9 ~4.5mins (2.25)"
         }
       ]
     },
@@ -61,7 +61,7 @@
       "member": "Quân Đào",
       "tasks": [
         {
-          "date": "28-Dec",
+          "date": "29-Dec",
           "dueDate": "7/1",
           "task": "Studiohumanity: animation ~1 in 3 mins tiếp (2)"
         }
