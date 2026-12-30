@@ -1,33 +1,19 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "responses": [
     {
-      "date": "2026-12-29",
-      "message": "",
-      "submittedAt": "2026-12-29T11:00:55.886Z",
+      "userId": "ou_e0897ef23f084625d708cd50c16468db",
+      "submittedAt": "2026-12-30T10:46:25.720Z",
+      "date": "2026-12-30",
       "tasks": [
         {
-          "progress": "30%",
-          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
-          "timeSpent": "8h",
-          "title": "Cengage: Video 9 ~4.5mins (2.25)"
+          "taskId": "ou_e0897ef23f084625d708cd50c16468db-0",
+          "title": "SN Priority: 87. Nursing Care Plan for Heart Failure (CHF)~ 9 mins",
+          "progress": "100%",
+          "timeSpent": "8h"
         }
       ],
-      "userId": "ou_ce056c51b867b816a10b42f6466bcd70"
-    },
-    {
-      "date": "2026-12-29",
-      "message": "off 0,25\ncòn lại làm guide cengage",
-      "submittedAt": "2026-12-29T11:18:43.614Z",
-      "tasks": [
-        {
-          "progress": "50%",
-          "taskId": "ou_5164f9cd3ea33166c65a61b378bb114d-0",
-          "timeSpent": "4.5h",
-          "title": "Cengage: Video 12 ~5.2 mins (2.5)"
-        }
-      ],
-      "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+      "message": ""
     }
   ]
 }
