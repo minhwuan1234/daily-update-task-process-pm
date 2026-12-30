@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-30",
-      "message": "Task 1 đợi hỏi lại khách\ncòn lại nghiên cứu lì xì",
+      "message": "Task 1 Äá»£i há»i láº¡i khÃ¡ch\ncÃ²n láº¡i nghiÃªn cá»©u lÃ¬ xÃ¬",
       "submittedAt": "2026-12-30T11:04:14.815Z",
       "tasks": [
         {
@@ -34,6 +34,20 @@
         }
       ],
       "userId": "ou_5164f9cd3ea33166c65a61b378bb114d"
+    },
+    {
+      "userId": "ou_ce056c51b867b816a10b42f6466bcd70",
+      "submittedAt": "2026-12-30T11:06:40.085Z",
+      "date": "2026-12-30",
+      "tasks": [
+        {
+          "taskId": "ou_ce056c51b867b816a10b42f6466bcd70-0",
+          "title": "Cengage: Video 9 ~4.5mins (2.25)",
+          "progress": "70%",
+          "timeSpent": "8h"
+        }
+      ],
+      "message": ""
     }
   ]
 }
